@@ -27,7 +27,7 @@ The `LayeredCommandExecutor` allows you to easily build sub-commands without hav
 LayeredCommandExecutor lce = new LayeredCommandExecutor();
 ```
 
-If you have a base command, then you just add it like so
+Once you have created your `LayeredCommandExecutor` you can simply register it, because it implements `CommandExecutor` If you have a base command, then you just add it like so
 
 ```JAVA
 LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA(msgSender));
@@ -59,3 +59,5 @@ public class CommandA implements CommandExecutor {
 
 }
 ```
+
+So this is pretty familiar, Trying to do a sub-commands with
