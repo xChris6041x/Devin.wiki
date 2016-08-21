@@ -30,10 +30,32 @@ LayeredCommandExecutor lce = new LayeredCommandExecutor();
 If you have a base command, then you just add it like so
 
 ```JAVA
-LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA());
+LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA(msgSender));
 
 // OR
 
 LayeredCommandExecutor lce = new LayeredCommandExecutor();
-lce.setExecutor(new CommandA());
+lce.setExecutor(new CommandA(msgSender));
+```
+
+Here is the `CommandA` class.
+
+```JAVA
+public class CommandA implements CommandExecutor {
+    
+    private MessageSender msgSender;
+
+    public CommandA(MessageSender msgSender) {
+        this.msgSender = msgSender;
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
+        if(args.length == 1 && args[0].equalsIgnoreCase("hello"))
+            msgSender.info(sender, "Hello World");
+        else
+            msgSender.info(sender, "Where are you?");
+    }
+
+}
 ```
