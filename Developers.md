@@ -10,7 +10,8 @@ MessageSender msgSender = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] 
 Now that you have a `MessageSender` handy, you can now use it to send messages to players (or any `CommandSender`), the console, or give it to another part of the API for it to use your headers.
 
 ```JAVA
-msgSender.verbose(player, "Hello Player!") // Sends message to player without any headers.
+// Sends message to player without any headers.
+msgSender.verbose(player, "Hello Player!")
 msgSender.info(sender, "This is important information.") // Sends a message to sender with the info header.
 msgSender.error(sender, "Critical Error!") // Sends a message to sender with the error header.
 
