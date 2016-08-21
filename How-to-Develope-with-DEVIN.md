@@ -30,36 +30,12 @@ LayeredCommandExecutor lce = new LayeredCommandExecutor();
 Once you have created your `LayeredCommandExecutor` you can simply register it, because it implements `CommandExecutor`. If you have a base command, then you just add it like so
 
 ```JAVA
-LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA(msgSender));
+LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA());
 
 // OR
 
 LayeredCommandExecutor lce = new LayeredCommandExecutor();
-lce.setExecutor(new CommandA(msgSender));
+lce.setExecutor(new CommandA());
 ```
 
-Here is the `CommandA` class.
-
-```JAVA
-public class CommandA implements CommandExecutor {
-    
-    private MessageSender msgSender;
-
-    public CommandA(MessageSender msgSender) {
-        this.msgSender = msgSender;
-    }
-
-    @Override
-    public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
-        if(args.length == 2 && args[0].equalsIgnoreCase("hello"))
-            msgSender.info(sender, "Hello " + args[1]);
-        else
-            msgSender.info(sender, "Where are you?");
-    }
-
-}
-```
-
-So this is pretty familiar, Trying to do a sub-commands with if statements. The next segment will introduce Command layers, which will help us organize our code a bit better.
-
-### Command Layers
+So our command structure so far is `/A`. Now lets add a new sub-command, which is referred to as a command layer. We want the command to have a structure like this `/A message <message>`. This command will broadcast a message to everyone, with the message `<message>`.
