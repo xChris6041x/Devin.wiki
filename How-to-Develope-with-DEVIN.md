@@ -51,8 +51,8 @@ public class CommandA implements CommandExecutor {
 
     @Override
     public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
-        if(args.length == 1 && args[0].equalsIgnoreCase("hello"))
-            msgSender.info(sender, "Hello World");
+        if(args.length == 2 && args[0].equalsIgnoreCase("hello"))
+            msgSender.info(sender, "Hello " + args[1]);
         else
             msgSender.info(sender, "Where are you?");
     }
@@ -60,4 +60,6 @@ public class CommandA implements CommandExecutor {
 }
 ```
 
-So this is pretty familiar, Trying to do a sub-commands with
+So this is pretty familiar, Trying to do a sub-commands with if statements. The next segment will introduce Command layers, which will help us organize our code a bit better.
+
+### Command Layers
