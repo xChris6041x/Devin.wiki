@@ -3,8 +3,18 @@
 The `MessageSender` is an object that you create that allows you to tell DEVIN about any info headers and error headers you have for your messages. Here is how you create one:
 
 ```JAVA
-// [INFO] is the info header and [ERROR] is the error header, it is also colored red.
+// [INFO] is the info header and [ERROR] is the error header.
 MessageSender msgSender = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 ```
 
-This code created a `MessageSender` where the info header is `[INFO] ` and the error header is `[ERROR]` with the color red. Here is how you use it.
+Now that you have a `MessageSender` handy, you can now use it to send messages to players (or any `CommandSender`), the console, or give it to another part of the API for it to use your headers.
+
+```JAVA
+msgSender.verbose(player, "Hello Player!") // Sends message to player without any headers.
+msgSender.info(sender, "This is important information.") // Sends a message to sender with the info header.
+msgSender.error(sender, "Critical Error!") // Sends a message to sender with the error header.
+
+msgSender.verbose("Hello Player!") // Sends message to the console without any headers.
+msgSender.info("This is important information.") // Sends a message to the console with the info header.
+msgSender.error("Critical Error!") // Sends a message to the console with the error header.
+```
