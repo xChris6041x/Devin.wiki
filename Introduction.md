@@ -4,6 +4,6 @@ Devin is a Spigot plugin (MC 1.10) that give developers more tools to get their 
 
 ## Features
 * Simple multi-layered sub-commands.
-* Annotations for specifying command properties.
+* Annotations for command properties and restrictions.
 * Automated help command that uses annotations to output each command. 
 * Custom objects linked to players which can be temporary or permanent.
