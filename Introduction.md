@@ -1,6 +1,6 @@
 # Welcome to the DEVIN Wiki
 
-Devin is a Spigot plugin (MC 1.10) that give developers more tools to get their projects done faster with Devin's APIs.
+DEVIN is a Spigot plugin (MC 1.10) that give developers more tools and API's to get their projects done faster and gives players unified commands for accessing information across multiple plugins.
 
 ## Features
 * Add info and error headers to messages easily
