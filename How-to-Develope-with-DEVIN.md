@@ -21,4 +21,19 @@ msgSender.error(sender, "Critical Error!")
 _You can omit the first argument and it will send messages to the console._
 
 ## LayeredCommandExecutor
-The `LayeredCommandExecutor` allows you to easily build sub-commands without having to worry about cumbersome if statements or where in the `args` variable the actual arguments are and not the sub-command labels.
+The `LayeredCommandExecutor` allows you to easily build sub-commands without having to worry about cumbersome if statements or where in the `args` variable the actual arguments are and not the sub-command labels. Creating a LayeredCommandExecutor is very simple.
+
+```JAVA
+LayeredCommandExecutor lce = new LayeredCommandExecutor();
+```
+
+If you have a base command, then you just add it like so
+
+```JAVA
+LayeredCommandExecutor lce = new LayeredCommandExecutor(new CommandA());
+
+// OR
+
+LayeredCommandExecutor lce = new LayeredCommandExecutor();
+lce.setExecutor(new CommandA());
+```
