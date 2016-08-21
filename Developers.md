@@ -20,3 +20,6 @@ msgSender.info(sender, "This is important information.")
 msgSender.error(sender, "Critical Error!")
 ```
 _You can omit the first argument and it will send messages to the console._
+
+## LayeredCommandExecutor
+The `LayeredCommandExecutor` allows you to easily build sub-commands without having to worry about cumbersome if statements or where in the `args` variable the actual arguments are and not the sub-command labels.
