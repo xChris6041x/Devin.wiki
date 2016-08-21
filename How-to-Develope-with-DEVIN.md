@@ -1,4 +1,3 @@
-# How to Develop with DEVIN
 ## MessageSender
 The `MessageSender` is an object that you create that allows you to tell DEVIN about any info headers and error headers you have for your messages. It also shortens your code when sending messages to players or consoles because you no longer have to put your headers at the beginning of messages. The code below shows you how to build one.
 
