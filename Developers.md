@@ -5,3 +5,5 @@ The MessageSender is an object that you create that allows you to tell DEVIN (an
 ```JAVA
 MessageSender msgSender = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 ```
+
+This code created a MessageSender where the info header is `[INFO] ` and the error header is `[ERROR]` with the color red.
