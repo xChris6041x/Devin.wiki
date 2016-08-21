@@ -4,7 +4,7 @@ Devin is a Spigot plugin (MC 1.10) that give developers more tools to get their 
 
 ## Features
 * Add info and error headers to messages easily
-* Other aspects can take advantage of using your info and error headers.
+* Other aspects of DEVIN can take advantage of using your info and error headers.
 * Validation class to eliminate cumbersome number converting.
 * Simple multi-layered sub-commands.
 * Annotations for command properties and restrictions.
