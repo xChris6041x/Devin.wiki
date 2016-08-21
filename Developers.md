@@ -12,10 +12,13 @@ Now that you have a `MessageSender` handy, you can now use it to send messages t
 ```JAVA
 // Sends message to player without any headers.
 msgSender.verbose(player, "Hello Player!")
-msgSender.info(sender, "This is important information.") // Sends a message to sender with the info header.
-msgSender.error(sender, "Critical Error!") // Sends a message to sender with the error header.
+// Sends a message to sender with the info header.
+msgSender.info(sender, "This is important information.")
+// Sends a message to sender with the error header.
+msgSender.error(sender, "Critical Error!")
 
-msgSender.verbose("Hello Player!") // Sends message to the console without any headers.
+// Sends message to the console without any headers.
+msgSender.verbose("Hello Player!")
 msgSender.info("This is important information.") // Sends a message to the console with the info header.
 msgSender.error("Critical Error!") // Sends a message to the console with the error header.
 ```
