@@ -13,7 +13,7 @@ Before we get into building the commands now, we should describe how our command
 ```
 /calc add <num1> <num2>
 /calc multiple|multi <num1> [num2] (Multiplies by itself if num2 is missing).
-/calc player health
+/calc player health [player]
 ```
 
 Now trying to write this code the traditional way would be a lot of error checking and making sure you get the arguments just write so that the sub commands work properly. With DEVIN, this is no longer a hassle. Here is the add command:
@@ -44,9 +44,9 @@ public class MathCommands implements Commandable {
     ...
 
     @Command(struct = "calc multiply", aliases = { "multi" }, params = { "num1", "num2" })
-    public CommandResult multi(CommandSender sender, int num1, @OptionalArg({ Integer.MIN_VALUE + ""}) int num2) {
-        int result;
-        if (num2 == Integer.MIN_VALUE) {
+    public CommandResult multi(CommandSender sender, double num1, @OptionalArg({ Double.MIN_VALUE + ""}) double num2) {
+        double result;
+        if (num2 == Double.MIN_VALUE) {
             result = num1 * num1;
         }
         else {
@@ -70,14 +70,14 @@ public class MathCommands implements Commandable {
 
     ...
 
-    @Command(struct = "calc player health", aliases = { "multi" }, params = { "num1", "num2" })
-    public CommandResult multi(CommandSender sender, int num1, @OptionalArg({ Integer.MIN_VALUE + ""}) int num2) {
-        int result;
-        if (num2 == Integer.MIN_VALUE) {
-            result = num1 * num1;
+    @Command(struct = "calc player health", params = { "player " })
+    public CommandResult playerHealth(Player p, @OptionalArg Player player) {
+        double result;
+        if (player == null) {
+            result = p.getHealth();
         }
         else {
-            result = num1 * num2
+            result = player.getHealth();
         }
 
         return CommandResult.success("Result: " + result);
