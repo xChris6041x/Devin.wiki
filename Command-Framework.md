@@ -22,7 +22,7 @@ Now trying to write this code the traditional way would be a lot of error checki
 ```JAVA
 public class MathCommands implements Commandable {
 
-    @Command(struct = "calc add")
+    @Command(struct = "calc add", params = { "num1", "num2" })
     public CommandResult add(CommandSender sender, int num1, int num2) {
         sender.sendMessage("Result: " + (num1 + num2));
         return CommandResult.success();
