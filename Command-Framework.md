@@ -1,7 +1,32 @@
-Now we get into what makes DEVIN really great, it's powerful command framework. To show you how to use this command framework works, I will build a simple calculator command class where you can add, multiply, and divide numbers and have a command to give back how much health the player who ran the command has. A few things you need to know first before jumping into some code. The first thing you need to know is that DEVIN's commands are method based. This means that you can have multiple commands in a single class unlike Spigot's which is class based. The second thing is you need to put all your methods into a class that implements ```Commandable```. Here is the start of our class:
+Now we get into what makes DEVIN really great, it's powerful command framework. To show you how to use this command framework works, I will build a simple calculator command class where you can add, multiply, and divide numbers and have a command to give back how much health the player who ran the command has. Here is the start of our commands:
 
 ```JAVA
 public class MathCommands implements Commandable {
+
+}
+```
+
+The first thing to notice is that this doesn't implement ```CommandExecutor``` and there are no methods. This is because DEVIN's command framework works similar to Spigot's Event API. You just have a class that implements Commandable and methods inside the class that are annotated so the command framework and register those commands.
+
+Before we get into building the commands now, we should describe how our command are going to be used.
+
+```
+/calc add <num1> <num2>
+/calc multiple|multi <num1> <num2>
+/calc divide <num1> <num2>
+/calc player health [player]
+```
+
+Now trying to write this code the traditional way would be a lot of error checking and making sure you get the arguments just write so that the sub commands work properly. With DEVIN, this is no longer a hassle. Here is the add command:
+
+```JAVA
+public class MathCommands implements Commandable {
+
+    @Command(struct = "calc add")
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        sender.sendMessage("Result: " + (num1 + num2));
+        return CommandResult.success();
+    }
 
 }
 ```
