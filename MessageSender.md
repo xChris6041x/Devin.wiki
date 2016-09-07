@@ -1,4 +1,3 @@
-## MessageSender
 The `MessageSender` is an object that you create that allows you to tell DEVIN about any info headers and error headers you have for your messages. It also shortens your code when sending messages to `CommandSender`'s or broadcasting them because you no longer have to format your messages everytime. The code below shows you how to build one.
 
 ```JAVA
