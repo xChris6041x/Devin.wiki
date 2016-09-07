@@ -8,17 +8,22 @@ MessageSender ms = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 Now that you have a `MessageSender` handy, you can now use it to send messages to players (or any other `CommandSender`), the console, or give it to other API's so they can use the same headers.
 
 ```JAVA
+...
+
 // Sends message to player without any headers.
 ms.send(player, "Hello Player!");
 
-// Sends a message to sender with the info header.
-ms.info(sender, "This is important information.");
+// Sends multiple messages to sender with the info header
+// using variable parameters.
+ms.info(sender, "This is important information.", "You get a free diamond!");
 
-// Sends a message to sender with the error header.
-ms.error(sender, "Critical Error!");
+// Sends multiple message to sender with the error header
+// using a String array.
+String[] errors = new String[]{ "Critical Error!", "Shutting down the server" };
+ms.error(sender, errors);
 ```
 
-If you want to broadcast the message instead, you can also do that with the ```MessageSender```
+If you want to broadcast the message instead, you can also do that with the ```MessageSender```.
 
 ```JAVA
 // Broadcasts a message without headers.
@@ -30,5 +35,3 @@ ms.info("This is important.");
 // Broadcasts a message with the error headers.
 ms.error("Fatal error has occurred.");
 ```
-
-Another nice thing the ```MessageSender``` does for you is it shortens how much you have to write if you want to send multiple messages.
