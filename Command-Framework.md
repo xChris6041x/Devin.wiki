@@ -24,8 +24,8 @@ public class MathCommands implements Commandable {
 
     @Command(struct = "calc add", params = { "num1", "num2" })
     public CommandResult add(CommandSender sender, int num1, int num2) {
-        sender.sendMessage("Result: " + (num1 + num2));
-        return CommandResult.success();
+        int result = num1 + num2;
+        return CommandResult.success("Result: " + result);
     }
 
 }
@@ -33,4 +33,6 @@ public class MathCommands implements Commandable {
 
 This probably looks very foreign, but it makes developing commands a lot easier. The first line is the ```@Command``` annotation. This tells DEVIN that this method is a command. ```struct``` is the only required field. This is how you command will look if you typed it into the console. Or if you're a player it's just ```/calc add```. You can add more and more sub-commands to the ```struct```, you are not limited by one sub-command. The ```params``` is an array of String that tell the users what the names of the parameters are when they do something wrong.
 
-The next thing you should see is that there is no ```String[] args``` variable. That is because DEVIN has already taken care of that for you. It has taken care of the sub-commands and it has taken care of making sure that your arguments are the correct data type. It also sends error messages to the ```CommandSender``` if they typed in something wrong with your ```MessageSender```.
+The next thing you should see is that there is no ```String[] args``` variable. That is because DEVIN has already taken care of that for you. It has taken care of the sub-commands and it has taken care of making sure that your arguments are the correct data type. It also sends error messages to the ```CommandSender``` if they typed in something wrong with your ```MessageSender```. Then DEVIN calls your method with the correct data types and now you don't have to deal with the hassle of using the ```args``` variable.
+
+The last new thing with this code is the CommandResult. Instead of telling DEVIN whether your command succeeded or failed, you can tell it that your command succeeded with a message or failed with a message, or tell it to show the usage (you can also add a message to that as well). These messages also use your ```MessageSender```.
