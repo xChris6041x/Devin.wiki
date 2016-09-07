@@ -48,8 +48,15 @@ public class MathCommands implements Commandable {
     }
 
     @Command(struct = "calc multiply", aliases = { "multi" }, params = { "num1", "num2" })
-    public CommandResult multi(CommandSender sender, int num1, int num2) {
-        int result = num1 * num2;
+    public CommandResult multi(CommandSender sender, int num1, @OptionalParam(Integer.MIN_VALUE) int num2) {
+        int result;
+        if (num2 == Integer.MIN_VALUE) {
+            result = num1 * num1;
+        }
+        else {
+            result = num1 * num2
+        }
+
         return CommandResult.success("Result: " + result);
     }
 
