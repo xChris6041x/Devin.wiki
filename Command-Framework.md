@@ -1,4 +1,4 @@
-Now we get into what makes DEVIN really great, it's powerful command framework. To show you how to use this command framework works, I will build a simple calculator command class where you can add, multiply, and divide numbers and have a command to give back how much health the player who ran the command has. Here is the start of our commands:
+Now we get into what makes DEVIN really great, it's powerful command framework. To show you how to use this command framework works, we will build a simple calculator command class where you can add, multiply, and divide numbers and have a command to give back how much health the player who ran the command has. Here is the start of our commands:
 
 ```JAVA
 public class MathCommands implements Commandable {
@@ -30,3 +30,6 @@ public class MathCommands implements Commandable {
 
 }
 ```
+
+This probably looks very foreign, but it makes developing commands a lot easier. The first line is the ```@Command``` annotation. This tells DEVIN that this method is a command. ```struct``` is the only required field. This is how you command will look if you typed it into the console. Or if you're a player it's just ```/calc add```. You can add more and more sub-commands to the ```struct```, you are not limited by one sub-command.
+
