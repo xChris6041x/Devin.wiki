@@ -44,7 +44,7 @@ public class MathCommands implements Commandable {
     ...
 
     @Command(struct = "calc multiply", aliases = { "multi" }, params = { "num1", "num2" })
-    public CommandResult multi(CommandSender sender, int num1, @OptionalParam(Integer.MIN_VALUE) int num2) {
+    public CommandResult multi(CommandSender sender, int num1, @OptionalArg({ Integer.MIN_VALUE + ""}) int num2) {
         int result;
         if (num2 == Integer.MIN_VALUE) {
             result = num1 * num1;
@@ -58,3 +58,7 @@ public class MathCommands implements Commandable {
 
 }
 ```
+
+This command introduces two new concepts: aliases and optional arguments. Aliases allows you to give your command multiple ways to execute it. This command can be executed like ```/calc multiply``` or ```/calc multi```. From the example you can see that aliases only change the last part of the structure. 
+
+Optional arguments are parameters that are annotated with @OptionalArg. This annotation can have one value, which is the default value if the arguments is not there. Even though the default value is an array of strings, this is parsed into an object when the command is registered. If you don't give a default value, then it will be ```null```.
