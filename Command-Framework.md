@@ -70,7 +70,7 @@ public class MathCommands implements Commandable {
 
     ...
 
-    @Command(struct = "calc player health", params = { "player " })
+    @Command(struct = "calc player health", params = { "player " }, perms = { "xyz.query-health" })
     public CommandResult playerHealth(Player p, @OptionalArg Player player) {
         double result;
         if (player == null) {
@@ -85,3 +85,7 @@ public class MathCommands implements Commandable {
 
 }
 ```
+
+This command also, like the last ones, shows you a few more features in the command framework. This shows you how to add permissions to a command, make a command player only, and how to get players as arguments. The first part is pretty straight forward. You use the ```perms``` value to add permissions that ```CommandSender```s must have in order to use this command. If they don't have the permissions an error will come up.
+
+Creating player only commands is very simple using DEVIN. When something executes this method, it checks to make sure that the first parameters type is a super class of the ```sender```. If it's not, it can't run the command. In short, this means when you put the first parameter as type ```Player```, only players can run this command. If you made it ```ConsoleCommandSender```, the only the console could run this command.
