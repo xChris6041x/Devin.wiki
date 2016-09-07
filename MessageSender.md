@@ -5,7 +5,7 @@ The `MessageSender` is an object that you create that allows you to tell DEVIN a
 MessageSender ms = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 ```
 
-Now that you have a `MessageSender` handy, you can now use it to send messages to players (or any other `CommandSender`s), broadcast messages, or give it to other API's so they can use the same headers.
+Now that you have a `MessageSender` handy, you can now use it to send messages to CommandSenders, broadcast messages, or give it to other API's so they can use the same message headers.
 
 ```JAVA
 ...
