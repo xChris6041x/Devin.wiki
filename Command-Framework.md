@@ -31,5 +31,6 @@ public class MathCommands implements Commandable {
 }
 ```
 
-This probably looks very foreign, but it makes developing commands a lot easier. The first line is the ```@Command``` annotation. This tells DEVIN that this method is a command. ```struct``` is the only required field. This is how you command will look if you typed it into the console. Or if you're a player it's just ```/calc add```. You can add more and more sub-commands to the ```struct```, you are not limited by one sub-command.
+This probably looks very foreign, but it makes developing commands a lot easier. The first line is the ```@Command``` annotation. This tells DEVIN that this method is a command. ```struct``` is the only required field. This is how you command will look if you typed it into the console. Or if you're a player it's just ```/calc add```. You can add more and more sub-commands to the ```struct```, you are not limited by one sub-command. The ```params``` is an array of String that tell the users what the names of the parameters are when they do something wrong.
 
+The next thing you should see is that there is no ```String[] args``` variable. That is because DEVIN has already taken care of that for you. It has taken care of the sub-commands and it has taken care of making sure that your arguments are the correct data type. It also sends error messages to the ```CommandSender``` if they typed in something wrong with your ```MessageSender```.
