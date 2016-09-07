@@ -41,11 +41,7 @@ Now that we've gone through that, lets add the multiplication command.
 ```JAVA
 public class MathCommands implements Commandable {
 
-    @Command(struct = "calc add", params = { "num1", "num2" })
-    public CommandResult add(CommandSender sender, int num1, int num2) {
-        int result = num1 + num2;
-        return CommandResult.success("Result: " + result);
-    }
+    ...
 
     @Command(struct = "calc multiply", aliases = { "multi" }, params = { "num1", "num2" })
     public CommandResult multi(CommandSender sender, int num1, @OptionalParam(Integer.MIN_VALUE) int num2) {
