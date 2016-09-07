@@ -9,12 +9,26 @@ Now that you have a `MessageSender` handy, you can now use it to send messages t
 
 ```JAVA
 // Sends message to player without any headers.
-ms.verbose(player, "Hello Player!")
+ms.send(player, "Hello Player!");
 
 // Sends a message to sender with the info header.
-ms.info(sender, "This is important information.")
+ms.info(sender, "This is important information.");
 
 // Sends a message to sender with the error header.
-ms.error(sender, "Critical Error!")
+ms.error(sender, "Critical Error!");
 ```
-_You can omit the first argument and it will broadcast the message._
+
+If you want to broadcast the message instead, you can also do that with the ```MessageSender```
+
+```JAVA
+// Broadcasts a message without headers.
+ms.broadcast("Hello Everyone!");
+
+// Broadcasts a message with the info headers.
+ms.info("This is important.");
+
+// Broadcasts a message with the error headers.
+ms.error("Fatal error has occurred.");
+```
+
+Another nice thing the ```MessageSender``` does for you is it shortens how much you have to write if you want to send multiple messages.
