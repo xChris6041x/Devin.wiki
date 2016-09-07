@@ -1,1 +1,0 @@
-Download the plugin at [ENTER LINK HERE]
