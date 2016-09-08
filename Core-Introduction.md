@@ -1,7 +1,7 @@
 DEVIN has a lot to offer as far as making Spigot development a lot simpler and more maintainable, so there are a few helper classes that are part of DEVIN that will be gone over in this introduction. Most of the helper classes will be referred to in other parts of the wiki, so it is a good idea to understand them.
 
 # Message Sender
-The `MessageSender` is an object that you create that allows you to tell DEVIN about any info headers and error headers you have for your messages. It also shortens your code when sending messages to `CommandSender`'s or broadcasting them because you no longer have to format your messages everytime. The code below shows you how to build one.
+The `MessageSender` is an object that tells DEVIN about any info headers and error headers for your messages. It also shortens code when sending messages to `CommandSender`'s or broadcasting them because the `MessageSender` adds the headers for you.
 
 ```JAVA
 // [INFO] is the info header and [ERROR] is the error header.
