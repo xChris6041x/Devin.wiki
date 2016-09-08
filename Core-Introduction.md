@@ -62,22 +62,12 @@ This array will be paginated with a page length of 3.
 | Hello Universe! |
 | Goodbye Page 2  |
 
-- Hello World
-- This is cool
-- Look at this!
-- New Page :)
-- Hello Universe!
-- Goodbye Page 2
-
 **Paginated**: 
-- Page 0
-  - Hello World
-  - This is cool
-  - Look at this!
-- Page 1
-  - New Page :)
-  - Hello Universe!
-  - Goodbye Page 2
+| Page 0          | Page 1          |
+| :-------------: | :-------------: |
+| Hello World     | New Page :)     |
+| This is cool    | Hello Universe! |
+| Look at this!   | Goodbye Page 2  |
 
 ```JAVA
 String[] book = {
