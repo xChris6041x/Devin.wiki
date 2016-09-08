@@ -26,7 +26,7 @@ String[] errors = new String[]{ "Critical Error!", "Shutting down the server" };
 ms.error(sender, errors);
 ```
 
-If you want to broadcast the message instead, you can also do that with the `MessageSender`.
+Below is broadcasting messages.
 
 ```JAVA
 // Broadcasts a message without headers.
