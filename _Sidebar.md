@@ -2,8 +2,6 @@
 - [MessageSender](https://github.com/xChris6041x/Devin/wiki/MessageSender)
 - [Command Framework](https://github.com/xChris6041x/Devin/wiki/Command-Framework)
 
-# PlayerData
-
 # Mailing
 
-# PlayerRequest
+- COMING SOON
