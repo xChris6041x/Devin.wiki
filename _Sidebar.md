@@ -4,8 +4,12 @@
 - _Introduction_
 
 ### Commands 101
-- _Setting up Command Class_
+- _Getting Started_
 - _Creating a Command_
+- _Aliases_
+- _Parameter Names_
+- _Permissions_
+- _Optional Arguments_
 
 ### Commands 102
 - _Dependency Injection_
