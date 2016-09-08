@@ -85,7 +85,7 @@ String[] page1 = CommandUtils.pagination(book, /* Page Length */ 3, /* Page Numb
 String[] page2 = CommandUtils.pagination(book, 3, 1)
 ```
 
-If a page number higher than the number of pages or lower than 0, the method just bounds it to the closest page.
+If a page number higher than the number of pages or lower than 0 is used, the method just bounds it to the closest page.
 
 ## Stringify
 When you stringify and arguments array, it combines all the arguments that are inside `'` or `"` into a single argument and returns the new argument array with the combined values.
