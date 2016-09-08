@@ -52,13 +52,10 @@ Pagination is taking a long list of strings (or array of strings) and separating
 This array will be paginated with a page length of 3.
 
 **Original**:
----------------
 | Hello World |
 ---------------
 | Hello World |
----------------
 | Hello World |
----------------
 
 - Hello World
 - This is cool
