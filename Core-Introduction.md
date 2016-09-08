@@ -48,7 +48,17 @@ ms.error("Fatal error has occurred.");
 Pagination is taking a long list of strings and separating them by pages. This is usfull when you have a lot of information such as the `/help`. This command separates all the commands into pages, so it doesn't fill up the screen.
 
 ```JAVA
-Arrays.asList(new String[]{ 
-    
-});
+String[] book = {
+    "Hello World",
+    "This is cool",
+    "Look at this!",
+    "New Page :)",
+    "Hello Universe!",
+    "Goodbye Page 2"
+}
+
+String[] page1 = CommandUtils.pagination(book, 3, 0);
+/*
+ * page1 = { "Hello World", "This is cool", "Look at this!" }
+ */
 ```
