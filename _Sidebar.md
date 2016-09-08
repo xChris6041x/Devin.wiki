@@ -1,8 +1,10 @@
 # Core
 - [MessageSender](https://github.com/xChris6041x/Devin/wiki/MessageSender)
 - [Command Framework](https://github.com/xChris6041x/Devin/wiki/Command-Framework)
-- Dependency Injection
-- Individualized Player Data
+- _Dependency Injection_
+- _Individualized Player Data_
 
 # Mailing
-- COMING SOON
+- Sending Mail to Player
+- PlayerRequest
+- Custom Mail Attachments
