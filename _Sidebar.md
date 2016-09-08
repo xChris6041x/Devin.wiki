@@ -9,4 +9,4 @@
 # Mailing
 - _Introduction_
 - _Player Requests_
-- _Custom Mail Attachments_
+- _Mail Attachments_
