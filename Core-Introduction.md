@@ -63,6 +63,7 @@ This array will be paginated with a page length of 3.
 | Goodbye Page 2  |
 
 **Paginated**: 
+
 | Page 0          | Page 1          |
 | :-------------: | :-------------: |
 | Hello World     | New Page :)     |
