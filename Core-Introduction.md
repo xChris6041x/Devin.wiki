@@ -94,4 +94,9 @@ When you stringify and arguments array, it combines all the arguments that are i
 **Original** `"notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'"`
 **Stringified** `"notch", "Hello World", "Hello notch on this lovely day!"`
 
-This is very useful if you have arguments that need spaces in them.
+This is very useful if you have arguments that can have spaces in them.
+
+```JAVA
+String[] args = { "notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'" };
+String[] stringifiedArgs = CommandUtils.stringify(args);
+```
