@@ -10,6 +10,7 @@
 - _Parameter Names_
 - _Permissions_
 - _Optional Arguments_
+- _Registering Commands_
 
 ### Commands 102
 - _Dependency Injection_
