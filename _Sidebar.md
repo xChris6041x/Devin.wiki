@@ -21,6 +21,9 @@
 - _Receiving Player Data_
 - _Adding Persistent Player Data_
 
+### Serializing
+- _Making an object Serializable-
+
 # Mailing
 - _Introduction_
 - _Mail Attachments_
