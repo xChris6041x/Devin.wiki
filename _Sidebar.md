@@ -4,7 +4,8 @@
 - _Introduction_
 
 ### Commands
-- [Command Framework](https://github.com/xChris6041x/Devin/wiki/Command-Framework)
+- _Setting up Command Class_
+- _Creating a Command_
 
 ### Advanced Commands
 - _Custom ObjectParsers_
