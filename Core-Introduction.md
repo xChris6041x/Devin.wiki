@@ -58,7 +58,10 @@ Pagination is taking a long list of strings (or array of strings) and separating
 - Goodbye Page 2
 
 **Stringified**: 
-- `"notch", "Hello World", "Hello notch on this lovely day!"`
+- Page 0
+  - Hello World
+  - This is cool
+  - Look at this!
 
 ```JAVA
 String[] book = {
