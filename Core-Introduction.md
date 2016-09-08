@@ -51,6 +51,7 @@ Pagination is taking a long list of strings (or array of strings) and separating
 ### Example
 **Original**: 
 - `"notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'"`
+
 **Stringified**: 
 - `"notch", "Hello World", "Hello notch on this lovely day!"`
 
