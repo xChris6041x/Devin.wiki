@@ -22,7 +22,8 @@
 - _Adding Persistent Player Data_
 
 ### Serializing
-- _Making an object Serializable-
+- _Making an object Serializable_
+- _Registering your Class_
 
 # Mailing
 - _Introduction_
