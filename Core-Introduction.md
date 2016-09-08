@@ -64,6 +64,7 @@ This array will be paginated with a page length of 3.
 
 **Paginated**: 
 
+| Paginated |
 | Page 0          | Page 1          |
 | :-------------: | :-------------: |
 | Hello World     | New Page :)     |
