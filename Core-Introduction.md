@@ -53,11 +53,14 @@ This array will be paginated with a page length of 3.
 
 **Original**:
 
-| Array       |
-| ----------- |
-| Hello World |
-| Hello World |
-| Hello World |
+| Array           |
+| --------------- |
+| Hello World     |
+| This is cool    |
+| Look at this!   |
+| New Page :)     |
+| Hello Universe! |
+| Goodbye Page 2  |
 
 - Hello World
 - This is cool
