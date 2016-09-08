@@ -53,7 +53,6 @@ This array will be paginated with a page length of 3.
 
 **Original**:
 | Hello World |
----------------
 | Hello World |
 | Hello World |
 
