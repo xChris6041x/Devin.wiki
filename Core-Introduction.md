@@ -8,7 +8,7 @@ The `MessageSender` is an object that tells DEVIN about any info headers and err
 MessageSender ms = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 ```
 
-Using the message sender from above, it can be used to send messages to `CommandSender`s, broadcast messages, or give it to other API's so it can use the same message headers.
+Using the message sender from above, it can send messages to `CommandSender`s, broadcast messages, or give it to other API's so it can use the same message headers.
 
 ```JAVA
 ...
