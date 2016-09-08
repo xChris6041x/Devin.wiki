@@ -4,5 +4,7 @@
 - Individualized Player Data
 
 # Mailing
-
 - COMING SOON
+
+# Advance Core
+- Dependency Injection
