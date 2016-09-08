@@ -67,3 +67,5 @@ String[] page1 = CommandUtils.pagination(book, 3, 0);
  */
 String[] page2 = CommandUtils.pagination(book, 3, 1)
 ```
+
+When you call `CommandUtils.pagination`, you put your array of strings (or a list of strings) as the first parameter, the second is the page length, and the third is the page number starting at 0.
