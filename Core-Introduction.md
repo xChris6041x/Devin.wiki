@@ -59,7 +59,7 @@ This array will be paginated with a page length of 3.
 - Hello Universe!
 - Goodbye Page 2
 
-**Stringified**: 
+**Paginated**: 
 - Page 0
   - Hello World
   - This is cool
