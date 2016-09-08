@@ -17,7 +17,9 @@
 - _Custom ObjectParsers_
 
 ### Player Data
-- _Player Data_
+- _Adding Player Data_
+- _Receiving Player Data_
+- _Adding Persistent Player Data_
 
 # Mailing
 - _Introduction_
