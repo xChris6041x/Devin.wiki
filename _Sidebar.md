@@ -4,7 +4,7 @@
 - _Introduction_
 - [Command Framework](https://github.com/xChris6041x/Devin/wiki/Command-Framework)
 - _Dependency Injection_
-- _Individualized Player Data_
+- _Player Data_
 
 # Mailing
 - _Introduction_
