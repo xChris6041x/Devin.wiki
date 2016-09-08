@@ -47,7 +47,7 @@ ms.error("Fatal error has occurred.");
 
 ## Pagination
 
-`CommandUtils.pagination(String[] or List<String>, int pageLength, int pageNumber (_starting at 0_))`
+`CommandUtils.pagination(String[], int pageLength, int pageNumber (_starting at 0_))`
 
 Pagination is taking a long list of strings and separating them by pages. This is usfull when you have a lot of information such as the `/help`. This command separates all the commands into pages, so it doesn't fill up the screen.
 
