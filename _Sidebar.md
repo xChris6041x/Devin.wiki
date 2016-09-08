@@ -2,7 +2,7 @@
 - _Getting Started_
 
 # Core
-- [Introduction](https://github.com/xChris6041x/Devin/wiki/Core---Introduction)
+- [Introduction](https://github.com/xChris6041x/Devin/wiki/Core-Introduction)
 
 ### Commands 101
 - _Getting Started_
