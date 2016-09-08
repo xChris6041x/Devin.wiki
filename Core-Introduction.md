@@ -57,8 +57,13 @@ String[] book = {
     "Goodbye Page 2"
 }
 
-String[] page1 = CommandUtils.pagination(book, 3, 0);
 /*
  * page1 = { "Hello World", "This is cool", "Look at this!" }
  */
+String[] page1 = CommandUtils.pagination(book, 3, 0);
+
+/*
+ * page2 = { "New Page :)", "Hello Universe!", "Goodbye Page 2" }
+ */
+String[] page2 = CommandUtils.pagination(book, 3, 1)
 ```
