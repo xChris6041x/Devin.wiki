@@ -51,7 +51,15 @@ Pagination is taking a long list of strings (or array of strings) and separating
 ### Example
 This array will be paginated with a page length of 3.
 
-**Original**: 
+**Original**:
+---------------
+| Hello World |
+---------------
+| Hello World |
+---------------
+| Hello World |
+---------------
+
 - Hello World
 - This is cool
 - Look at this!
