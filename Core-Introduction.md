@@ -75,4 +75,4 @@ If a page number higher than the number of pages or lower than 0, the method jus
 When you stringify and arguments array, it combines all the arguments that are inside `'` or `"` into a single argument and returns the new argument array with the combined values.
 
 ### Example
-Before: `{ "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'" }
+Before: `{ "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'" }`
