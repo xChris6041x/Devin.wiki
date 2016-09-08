@@ -45,3 +45,10 @@ ms.error("Fatal error has occurred.");
 `CommandUtils` is a class that does not need to be instantiated, but provides some utilities that are common when building commands such as pagination and combining arguments that are in quotes.
 
 ## Pagination
+Pagination is taking a long list of strings and separating them by pages. This is usfull when you have a lot of information such as the `/help`. This command separates all the commands into pages, so it doesn't fill up the screen.
+
+```JAVA
+Arrays.asList(new String[]{ 
+    
+});
+```
