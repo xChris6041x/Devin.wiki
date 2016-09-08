@@ -1,3 +1,4 @@
+- [Home](https://github.com/xChris6041x/Devin/wiki/)
 - _Getting Started_
 
 # Core
