@@ -48,6 +48,12 @@ ms.error("Fatal error has occurred.");
 ## Pagination
 Pagination is taking a long list of strings (or array of strings) and separating them by pages. This is useful when you have a lot of information such as the `/help`. This command separates all the commands into pages, so it doesn't fill up the screen.
 
+### Example
+**Original**: 
+- `"notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'"`
+**Stringified**: 
+- `"notch", "Hello World", "Hello notch on this lovely day!"`
+
 ```JAVA
 String[] book = {
     "Hello World",
@@ -75,7 +81,7 @@ If a page number higher than the number of pages or lower than 0, the method jus
 When you stringify and arguments array, it combines all the arguments that are inside `'` or `"` into a single argument and returns the new argument array with the combined values.
 
 ### Example
-**Original** `"notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'"`
+**Original**: `"notch", "\"Hello", "World\"", "'Hello", "notch", "on", "this", "lovely", "day!'"`
+**Stringified**: `"notch", "Hello World", "Hello notch on this lovely day!"`
 
-**Stringified**
-`"notch", "Hello World", "Hello notch on this lovely day!"`
+This is very useful if you have arguments that need spaces in them.
