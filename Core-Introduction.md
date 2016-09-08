@@ -41,6 +41,7 @@ ms.info("This is important.");
 ms.error("Fatal error has occurred.");
 ```
 
+
 # CommandUtils
 `CommandUtils` is a class that does not need to be instantiated, but provides some utilities that are common when building commands such as pagination and combining arguments that are in quotes.
 
