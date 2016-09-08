@@ -29,6 +29,8 @@ ms.error(sender, errors);
 Below is broadcasting messages.
 
 ```JAVA
+...
+
 // Broadcasts a message without headers.
 ms.broadcast("Hello Everyone!");
 
