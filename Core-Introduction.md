@@ -87,8 +87,8 @@ String[] book = {
     "Goodbye Page 2"
 }
 
-String[] page1 = CommandUtils.pagination(book, /* Page Length */ 3, /* Page Number */ 0);
-String[] page2 = CommandUtils.pagination(book, 3, 1)
+String[] page0 = CommandUtils.pagination(book, /* Page Length */ 3, /* Page Number */ 0);
+String[] page1 = CommandUtils.pagination(book, 3, 1)
 ```
 
 If a page number higher than the number of pages or lower than 0 is used, the method just bounds it to the closest page.
