@@ -133,7 +133,7 @@ This will now have a usage like `/add <num1> <num2>` which describes how the com
 ## Optional Arguments
 DEVIN allows for commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. There also cannot be required parameters after and optional parameter has been marked optional.
 
-To make a argument optional, annotate the parameter with `@OptionalArg`. This annotation can can take one value, it's default, or it can take none implying `null`. When you add a default value to a parameter it is the string (or string array) form of that value and is parsed after it is registered. Here is an example:
+To make a argument optional, annotate the parameter with `@OptionalArg`. This annotation can can take one value, it's default, or it can take none implying `null`. When you add a default value to a parameter it is the string (or string array) form of that value and is parsed after it is registered. Example:
 
 ```JAVA
 /*
@@ -142,7 +142,7 @@ To make a argument optional, annotate the parameter with `@OptionalArg`. This an
 public class MyCommands implements Commandable {
 
     @Command(struct = "add", params = { "message", "prefix", "player" })
-    public CommandResult add(CommandSender sender, String message, @OptionalArg("") prefix, @OptionalArg Player player) {
+    public CommandResult add(CommandSender sender, String message, @OptionalArg("") String prefix, @OptionalArg Player player) {
         String msg = prefix + message;
         if (player == null) {
            sender.sendMessage(msg);
@@ -154,3 +154,4 @@ public class MyCommands implements Commandable {
 
 }
 ```
+
