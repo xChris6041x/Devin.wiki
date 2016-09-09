@@ -92,3 +92,21 @@ public class MyCommands implements Commandable {
 
 }
 ```
+If a player would type the command `/demo hello`, it would return `hello` back to him. Here is a more complex example.
+
+```JAVA
+/*
+ * This command takes in two numbers and tells the sender the sum of them.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "add")
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
+This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and show the player the usage.
+
+Here is a list of supported data types (_as of September 9th, 2016_)
