@@ -156,3 +156,26 @@ public class MyCommands implements Commandable {
 In this situation if a sender would use the command `/tellz HELLO` It would display `hello` to the sender. If the sender would use `/tellz world hello:`, it would display `hello:world` to the sender. And the last scenario is `/tellz world hello: notch`. This would display `hello:world` to `notch`.
 
 ## Player Only Commands
+Making a command player only is very easy and requires very little code change. Lets take the code from the last section and make it a player only command.
+
+```JAVA
+/*
+ * This command tells a player a message or sends the message to his/herself.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "tellz", params = { "message", "prefix", "player" })
+    public CommandResult add(Player sender, String message, @OptionalArg("") String prefix, @OptionalArg Player player) {
+        String msg = prefix + message;
+        if (player == null) {
+           sender.sendMessage(msg);
+        }
+        else {
+           player.sendMessage(msg);
+        }
+    }
+
+}
+```
+
+By making the first parameter a `Player` guarantees that the `CommandSender` will be a player. DEVIN does this by only calling the command if the argument is the data type or the subclass of the data type. You can apply the same concept of a  player only command to a console only command by making the  
