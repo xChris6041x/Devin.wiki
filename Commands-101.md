@@ -4,4 +4,6 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 This section is just a basic overview about how the DEVIN command framework differs from the Spigot command framework. Lets first go over the features of DEVIN's command framework.
 
 ## Features
- - Uses methods instead of classes to call commands. This allows multiple commands in the same class.
+- Uses methods instead of classes to call commands. This allows multiple commands in the same class.
+- Intuitive command and sub-command setup to give focus on what the command does rather than how it is structured.
+- 
