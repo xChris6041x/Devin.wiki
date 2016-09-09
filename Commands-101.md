@@ -71,3 +71,5 @@ public class MyCommands implements Commandable {
 
 }
 ```
+
+## Command Arguments
