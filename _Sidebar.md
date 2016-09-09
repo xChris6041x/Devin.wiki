@@ -5,7 +5,7 @@
 - [Introduction](https://github.com/xChris6041x/Devin/wiki/Core-Introduction)
 
 ### Commands 101
-- _Getting Started_
+- [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
 - _Creating a Command_
 - _Aliases_
 - _Parameter Names_
