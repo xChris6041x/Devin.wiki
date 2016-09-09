@@ -16,3 +16,11 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 
 
 # Creating a Command
+The first thing you need to do to create a command is build a class that will hold all the command methods. To keep things structured this class must implement `Commandable`.
+
+```JAVA
+public class MyCommands implements Commandable {
+}
+```
+
+Now we can get into building a command. Each method in DEVIN which is going to be a command must be annotated with `@Command`. The only required field in the annotation is `struct` (short for structure). This field represents how the command will be structured, with the root command as the first string and all the sub commands after separated by spaces. The structure will resemble what you would type the command without the `/`.
