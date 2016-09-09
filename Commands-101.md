@@ -14,4 +14,4 @@ This section is just a basic overview about how the DEVIN command framework diff
 - Automatic string to data conversion with validation and messages that use the `MessageSender`.
 - Intuitively limits who can call the command depending on the `CommandSender` data type. This removes the need to check and cast to a `Player` or `ConsoleCommandSender`.
 - Limit who can use the command with permissions.
-- Commands return a `CommandResult` which can hold error messages or tell DEVIN to show the usage string.
+- Commands return a `CommandResult` which can hold error messages, success messages, or tell DEVIN to show the usage string.
