@@ -1,9 +1,6 @@
 The most powerful aspect of DEVIN is its unique command framework. Since there is a lot to cover about how this command framework works, each concept will be explained in depth about what it does and how plugins can take advantage of it.
 
-# Getting Started
-This section is just a basic overview about how the DEVIN command framework differs from the Spigot command framework. Lets first go over the features of DEVIN's command framework.
-
-## Features
+# Features
 - Commands registered per method, instead of per class.
 - Registers commands with the server without `plugin.yml`.
 - Uses annotations to store metadata about the command.
