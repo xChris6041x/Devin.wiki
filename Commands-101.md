@@ -30,4 +30,17 @@ The methods must also follow a set of rules for the command to function:
 - Must be `public`
 - Must return `CommandResult`
 - First parameter must be `CommandSender` or any subclass of it
+
+- Can have any method name.
 - Can have as many parameters after the first (including 0)
+
+Lets build a simple Hello World command using these rules.
+
+```JAVA
+public class MyCommands implements Commandable {
+
+    @Command(struct = "hello-world")
+    public CommandResult helloWorld
+
+}
+```
