@@ -5,7 +5,9 @@ This section is just a basic overview about how the DEVIN command framework diff
 
 ## Features
 - Uses methods instead of classes to call commands. This allows multiple commands in the same class.
+- Uses annotations to store metadata. This allows DEVIN to do most of the tedious and cumbersome code for you.
 - Intuitive command and sub-command setup to give focus on what the command does rather than how it is structured.
+- Add aliases to a command with just a simple string array.
 - Automatically [stringify](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#stringify) the original argument array.
 - Automatic String to data conversion with validation and messages that use the `MessageSender`.
 - Intuitively limits who can call the command depending on the `CommandSender` data type. This removes the need to check and cast to a `Player` or `ConsoleCommandSender`.
