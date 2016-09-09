@@ -8,4 +8,4 @@ This section is just a basic overview about how the DEVIN command framework diff
 - Intuitive command and sub-command setup to give focus on what the command does rather than how it is structured.
 - Gets rid of the `String[] args` (kinda) in favor of automatic type detection and conversion.
 - Automatic String to data conversion with validation and messages that use the `MessageSender`.
-- Intuitively limits who can call the command depending on the `CommandSender` data type.
+- Intuitively limits who can call the command depending on the `CommandSender` data type. This removes the need to check and cats to a `Player` or `ConsoleCommandSender`.
