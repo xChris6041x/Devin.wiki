@@ -17,7 +17,13 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Commands return a `CommandResult` instead of `boolean` for more control.
 
 ## CommandResult
+`CommandResult` is what all commands that are made with DEVIN's command framework need to return. This gives developers more flexibility about how they would like errors to be handled and how successes should be handled. The `CommandResult` has three different types is can return: success, failed, and usage. Success just ends quietly, errors must display an error message, and usage displays how the command should be used.
 
+```JAVA
+CommandResult.success(); // Successful execution.
+CommandResult.failed("Oh no! An error!") // Failed to execute.
+CommandResult.usage(); // Failed to execute and show usage.
+```  
 
 
 # Creating a Command
