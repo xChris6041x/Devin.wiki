@@ -6,4 +6,3 @@ This section is just a basic overview about how the DEVIN command framework diff
 ## Features
 - Uses methods instead of classes to call commands. This allows multiple commands in the same class.
 - Intuitive command and sub-command setup to give focus on what the command does rather than how it is structured.
-- 
