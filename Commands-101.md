@@ -141,7 +141,7 @@ To make a argument optional, annotate the parameter with `@OptionalArg`. This an
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add", params = { "message", "prefix", "player" })
+    @Command(struct = "tellz", params = { "message", "prefix", "player" })
     public CommandResult add(CommandSender sender, String message, @OptionalArg("") String prefix, @OptionalArg Player player) {
         String msg = prefix + message;
         if (player == null) {
@@ -155,3 +155,4 @@ public class MyCommands implements Commandable {
 }
 ```
 
+In this situation if a sender would use the command `/tellz HELLO` It would display `hello` to the sender. If the sender would use `/tellz world hello:`, it would display `hello:world` to the sender. And the last scenario is `/tellz world hello: notch`. This would display `hello:world` to `notch`.
