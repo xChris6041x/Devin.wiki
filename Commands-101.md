@@ -154,3 +154,5 @@ public class MyCommands implements Commandable {
 ```
 
 In this situation if a sender would use the command `/tellz HELLO` It would display `hello` to the sender. If the sender would use `/tellz world hello:`, it would display `hello:world` to the sender. And the last scenario is `/tellz world hello: notch`. This would display `hello:world` to `notch`.
+
+## Player Only Commands
