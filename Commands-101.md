@@ -114,9 +114,6 @@ If you need access to the arguments array directly. You can use the [ArgumentStr
 ### Naming your Arguments
 Right now, the previous commands have usages like `/demo <arg0>` and `/add <arg0> <arg1>`. This is not very useful for players using the command. You can name your arguments using the `param` field in the `@Command` annotation. Example:
 
-```
-If a player would type the command `/demo hello`, it would return `hello` back to him. Here is a more complex example.
-
 ```JAVA
 /*
  * This command takes in two numbers and tells the sender the sum of them.
