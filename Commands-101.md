@@ -10,7 +10,7 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Commands return a `CommandResult` instead of `boolean` for more control.
 - Generates a usage string based on the metadata and method signature.
 - Parses string to objects automatically with validation.
-- Intuitively limits the `CommandSender`s can use commands.
+- Intuitively limits which `CommandSender`s can use commands.
 - Supports aliases on commands and sub-commands.
 - Limit who can use commands with permissions.
 
