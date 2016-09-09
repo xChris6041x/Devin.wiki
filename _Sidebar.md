@@ -6,7 +6,7 @@
 
 ### Commands 101
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
-- _Creating a Command_
+- [Creating a Command](https://github.com/xChris6041x/Devin/wiki/Commands-101#creating-a-command)
 - _Aliases_
 - _Parameter Names_
 - _Permissions_
