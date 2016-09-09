@@ -7,6 +7,7 @@ This section is just a basic overview about how the DEVIN command framework diff
 - Uses methods instead of classes to call commands. This allows multiple commands in the same class.
 - Uses annotations to store metadata. This allows DEVIN to do most of the tedious and cumbersome code for you.
 - Intuitive command and sub-command setup to give focus on what the command does rather than how it is structured.
+- Generates usage based on the structure of the metadata and method header.
 - Add aliases to a command with just a simple string array.
 - Checks for optional arguments, and if not present, assign them with defaults or null.
 - Automatically [stringify](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#stringify) the original argument array.
