@@ -109,8 +109,5 @@ public class MyCommands implements Commandable {
 ```
 This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. 
 
-### Default Supported Data Types: _September 9th, 2016_
-- All primitives (boolean, byte, short, int, long, float, double)
-- String
-- ArgumentStream
-- Player (by name).
+Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here]().
+
