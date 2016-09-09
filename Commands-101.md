@@ -32,7 +32,7 @@ The methods must also follow a set of rules for the command to function:
 - Must have a minimum of one parameter
 - First parameter must be a `CommandSender` or any subclass of it
 
-Lets build a simple Hello World command using these rules.
+Here is how to build a simple **Hello World** command.
 
 ```JAVA
 public class MyCommands implements Commandable {
