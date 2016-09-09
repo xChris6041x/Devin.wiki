@@ -111,3 +111,4 @@ This is where DEVIN makes writing commands significantly easier. All that had to
 
 If you need access to the arguments array directly. You can use the [ArgumentStream]() as a data type. This data type is only allowed to be the last parameter in your method.
 
+## Optional Arguments
