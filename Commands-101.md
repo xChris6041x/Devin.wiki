@@ -1,6 +1,8 @@
 The most powerful aspect of DEVIN is its unique command framework. Since there is a lot to cover about how this command framework works, each concept will be explained in depth about what it does and how plugins can take advantage of it. Below is all the features that this command framework currently supports.
 
-# Features
+# Getting Started
+
+## Features
 - Commands registered per method, instead of per class.
 - Registers commands with the server without `plugin.yml`.
 - Uses annotations to store metadata about the command.
@@ -13,6 +15,9 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Intuitively limits who can call the command depending on the `CommandSender` data type.
 - Limit who can use the command with permissions.
 - Commands return a `CommandResult` instead of `boolean` for more control.
+
+## CommandResult
+
 
 
 # Creating a Command
