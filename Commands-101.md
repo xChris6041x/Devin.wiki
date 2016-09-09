@@ -111,6 +111,28 @@ This is where DEVIN makes writing commands significantly easier. All that had to
 
 If you need access to the arguments array directly. You can use the [ArgumentStream]() as a data type. This data type is only allowed to be the last parameter in your method.
 
+### Naming your Arguments
+Right now, the previous commands have usages like `/demo <arg0>` and `/add <arg0> <arg1>`. This is not very useful for players using the command. You can name your arguments using the `param` field in the `@Command` annotation. Example:
+
+```
+If a player would type the command `/demo hello`, it would return `hello` back to him. Here is a more complex example.
+
+```JAVA
+/*
+ * This command takes in two numbers and tells the sender the sum of them.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "add", params = { "num1", "num2" })
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
+
+This will now have a usage like `/add <num1> <num2>` which describes how the command should be used more clearly.
+
 ## Optional Arguments
 DEVIN allows for commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. There also cannot be required parameters after and optional parameter has been marked optional.
 
