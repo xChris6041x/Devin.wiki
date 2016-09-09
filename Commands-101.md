@@ -15,3 +15,5 @@ This section is just a basic overview about how the DEVIN command framework diff
 - Intuitively limits who can call the command depending on the `CommandSender` data type. This removes the need to check and cast to a `Player` or `ConsoleCommandSender`.
 - Limit who can use the command with permissions.
 - Commands return a `CommandResult` which can hold error messages, success messages, or tell DEVIN to show the usage string.
+
+I know that this is a lot of features to cover in code and to explain in detail, but the time you will save using DEVIN's command framework will be worth it.
