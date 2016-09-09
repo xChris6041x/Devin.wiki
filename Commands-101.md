@@ -24,3 +24,5 @@ public class MyCommands implements Commandable {
 ```
 
 Now we can get into building a command. Each method in DEVIN which is going to be a command must be annotated with `@Command`. The only required field in the annotation is `struct` (short for structure). This field represents how the command will be structured, with the root command as the first string and all the sub commands after separated by spaces. The structure will resemble what you would type the command without the forward slash. The command that is being executed is the last command or sub-command in the structure.
+
+The methods must also follow a strict set of rules for the command to function. The first is that the method _must_ return `CommandResult`. The next rule is the first parameter in your method must be of type `CommandSender` or any subclass of it.
