@@ -6,15 +6,15 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Commands registered per method, instead of per class.
 - Registers commands with the server without `plugin.yml`.
 - Uses annotations to store metadata about the command.
-- Intuitive command and sub-command setup.
+- Commands return a `CommandResult` instead of `boolean` for more control.
 - Generates a usage string based on the metadata and method header.
+- Parses string to data automatically with validation.
+- Intuitively limits who can call the command depending on the `CommandSender` data type.
+- Intuitive command and sub-command setup.
 - Supports aliases on commands and sub-commands.
 - Supports optional arguments with and without defaults.
 - Automatically [stringify](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#stringify) the original argument array.
-- Parses string to data automatically with validation.
-- Intuitively limits who can call the command depending on the `CommandSender` data type.
 - Limit who can use the command with permissions.
-- Commands return a `CommandResult` instead of `boolean` for more control.
 
 ## CommandResult
 `CommandResult` is what all commands that are made with DEVIN's command framework need to return. This gives developers more flexibility about how they would like errors to be handled and how successes should be handled. The `CommandResult` has three different types is can return: success, failed, and usage. Success just ends quietly, errors must display an error message, and usage displays how the command should be used. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
@@ -107,7 +107,7 @@ public class MyCommands implements Commandable {
 
 }
 ```
-This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. 
+This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here]().
 
-Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here]().
+If you need access to the arguments array directly. You can use the [ArgumentStream]() as a data type. This data type is only allowed to be the last parameter in your method.
 
