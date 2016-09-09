@@ -25,6 +25,22 @@ CommandResult.failed("Oh no! An error!") // Failed to execute.
 CommandResult.usage(); // Failed to execute and show usage.
 ```  
 
+You can also use success and usage to send messages. Success uses the info header, and usage uses the error header.
+
+```JAVA
+CommandResult.success("You did it!")
+CommandResult.usage("Sorry, that was wrong.")
+```
+
+The message headers can also be disabled when you send a success, error, or usage.
+
+```JAVA
+CommandResult.success("You did it!", false)
+CommandResult.error("Oh no! An error!", false)
+CommandResult.usage("Sorry, that was wrong.", false)
+```
+
+
 
 # Creating a Command
 The first thing you need to do to create a command is build a class that will hold all the command methods. To keep things structured this class must implement `Commandable`.
