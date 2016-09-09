@@ -111,4 +111,8 @@ This is where DEVIN makes writing commands significantly easier. All that had to
 
 
 ### Default Supported Data Types: _September 9th, 2016_
-- All primitives (byte, boolean, short, int, long, float, double)
+- All primitives (boolean, byte, short, int, long, float, double)
+- String
+- String[]
+- ArgumentStream
+- Player (by name).
