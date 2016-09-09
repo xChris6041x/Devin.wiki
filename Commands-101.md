@@ -14,4 +14,5 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Limit who can use the command with permissions.
 - Commands return a `CommandResult` instead of `boolean` for more control.
 
+
 # Creating a Command
