@@ -112,3 +112,4 @@ This is where DEVIN makes writing commands significantly easier. All that had to
 If you need access to the arguments array directly. You can use the [ArgumentStream]() as a data type. This data type is only allowed to be the last parameter in your method.
 
 ## Optional Arguments
+DEVIN allows for commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. 
