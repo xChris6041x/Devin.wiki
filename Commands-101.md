@@ -6,15 +6,13 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Commands registered per method, instead of per class.
 - Registers commands with the server without `plugin.yml`.
 - Uses annotations to store metadata about the command.
-- Commands return a `CommandResult` instead of `boolean` for more control.
-- Generates a usage string based on the metadata and method header.
-- Parses string to data automatically with validation.
-- Intuitively limits who can call the command depending on the `CommandSender` data type.
 - Intuitive command and sub-command setup.
+- Commands return a `CommandResult` instead of `boolean` for more control.
+- Generates a usage string based on the metadata and method signature.
+- Parses string to objects automatically with validation.
+- Intuitively limits the `CommandSender`s can use commands.
 - Supports aliases on commands and sub-commands.
-- Supports optional arguments with and without defaults.
-- Automatically [stringify](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#stringify) the original argument array.
-- Limit who can use the command with permissions.
+- Limit who can use commands with permissions.
 
 ## CommandResult
 `CommandResult` is what all commands that are made with DEVIN's command framework need to return. This gives developers more flexibility about how they would like errors to be handled and how successes should be handled. The `CommandResult` has three different types is can return: success, failed, and usage. Success just ends quietly, errors must display an error message, and usage displays how the command should be used. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
