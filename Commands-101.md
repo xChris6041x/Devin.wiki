@@ -29,10 +29,8 @@ The methods must also follow a set of rules for the command to function:
 
 - Must be `public`
 - Must return `CommandResult`
-- First parameter must be `CommandSender` or any subclass of it
-
-- Can have any method name.
-- Can have as many parameters after the first (including 0)
+- Must have a minimum of one parameter.
+- First parameter must be a `CommandSender` or any subclass of it
 
 Lets build a simple Hello World command using these rules.
 
