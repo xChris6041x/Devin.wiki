@@ -4,3 +4,22 @@ This wiki is for the people who want to go even more in depth into the DEVIN com
 DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](). To inject any of these things create a public field in your class and annotate it with @DevinInject. Example:
 
 ```JAVA
+public class MyCommands implements Commandable {
+
+    @DevinInject
+    public MyPlugin plugin;
+    @DevinInject
+    public MessageSender msgSender;
+
+    @Command(struct = "add", params = { "x", "y" })
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        msgSender.info("I have the message sender!");
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
+
+This currently only supports injecting the plugin that was put into the `CommandRegistrar` and the current `MessageSender` at the time of registration.
+
+# Custom ObjectParser
