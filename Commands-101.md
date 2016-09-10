@@ -180,4 +180,23 @@ public class MyCommands implements Commandable {
 
 By making the first parameter a `Player` guarantees that a player can only use this command. DEVIN does this by only calling the command if the `CommandSender` executing the command is the same class as the parameter or a subclass. You can apply the same concept of a player only command to a console only command by making the first parameter a `ConsoleCommandSender`.
 
+## Permissions
+Commands can have multiple permission which are required for a command sender to use the command. This is done simply by using the permissions in the `perms` value on the command annotation.
+
+```JAVA
+/*
+ * This command takes in two numbers and tells the sender the sum of them.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "add", params = { "num1", "num2" }, perms = { "math", "math.add" })
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
+
+When the command is registered, it also registers all permissions in the `perms` value.
+
 ## Aliases
