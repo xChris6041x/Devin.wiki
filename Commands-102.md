@@ -23,3 +23,24 @@ public class MyCommands implements Commandable {
 This currently only supports injecting the plugin that was put into the `CommandRegistrar` and the current `MessageSender` at the time of registration.
 
 # Custom ObjectParser
+If the default supported data types are not enough to support the needs of the plugin, a custom `ObjectParser` can be made. Registering new `ObjectParser`s must be done in the `onLoad` method of the plugin. To create one you have to pass a `Class<?>` and the `ObjectParser` to `ObjectParsers.registerParser`. The object parser method takes an ArgumentStream, which has already been checked whether there is one next argument. In this example, an `ObjectParser` is made for getting a `World` object by name.
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onLoad() {
+        ObjectParsers.registerParser(World.class, (args) -> {
+            String name = args.next();
+            World world = Bukkit.getWorld(name);
+            if (world == null) {
+                throw new IllegalArgumentException("World \"" + name + "\" does not exist.");
+            }
+            else {
+                return world;
+            }
+       });
+   }
+
+}
+```
