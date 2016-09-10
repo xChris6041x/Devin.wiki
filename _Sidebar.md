@@ -8,6 +8,12 @@
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
 - [Creating a Command](https://github.com/xChris6041x/Devin/wiki/Commands-101#creating-a-command)
   - [Command Methods](https://github.com/xChris6041x/Devin/wiki/Commands-101#command-methods)
+  - [Command Arguments](https://github.com/xChris6041x/Devin/wiki/Commands-101#command-arguments)
+  - [Optional Arguments](https://github.com/xChris6041x/Devin/wiki/Commands-101#optional-arguments)
+  - [Player Only Commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#player-only-commands)
+  - [Permissions](https://github.com/xChris6041x/Devin/wiki/Commands-101#permissions)
+  - [Aliases](https://github.com/xChris6041x/Devin/wiki/Commands-101#aliases)
+- [Registering Commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#registering-commands)
 
 ### Commands 102
 - _Dependency Injection_
