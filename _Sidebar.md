@@ -7,6 +7,7 @@
 ### Commands 101
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
 - [Creating a Command](https://github.com/xChris6041x/Devin/wiki/Commands-101#creating-a-command)
+  - [Command Methods](https://github.com/xChris6041x/Devin/wiki/Commands-101#command-methods)
 
 ### Commands 102
 - _Dependency Injection_
