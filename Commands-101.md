@@ -178,4 +178,4 @@ public class MyCommands implements Commandable {
 }
 ```
 
-By making the first parameter a `Player` guarantees that the `CommandSender` will be a player. DEVIN does this by only calling the command if the argument is the data type or the subclass of the data type. You can apply the same concept of a  player only command to a console only command by making the  
+By making the first parameter a `Player` guarantees that a player can only use this command. DEVIN does this by only calling the command if the `CommandSender` executing the command is the same class as the parameter or a subclass. You can apply the same concept of a player only command to a console only command by making the first parameter a `ConsoleCommandSender`.
