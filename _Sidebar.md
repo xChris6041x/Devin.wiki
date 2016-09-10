@@ -3,10 +3,10 @@
 
 # Core
 - [Introduction](https://github.com/xChris6041x/Devin/wiki/Core-Introduction)
-  - [Message Sender](#message-sender)
-  - [CommandUtils](#commandutils)
-    - [Pagination](#pagination)
-    - [Stringify](#stringify)
+  - [Message Sender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender)
+  - [CommandUtils](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#commandutils)
+    - [Pagination](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#pagination)
+    - [Stringify](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#stringify)
 
 ### Commands 101
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
