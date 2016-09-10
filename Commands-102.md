@@ -1,7 +1,7 @@
 This wiki is for the people who want to go even more in depth into the DEVIN command framework and get the most out of what it has to offer.
 
 # Dependency Injection
-DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](). To inject any of these things create a public field in your class and annotate it with @DevinInject. Example:
+DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). To inject any of these things create a public field in your class and annotate it with @DevinInject. Example:
 
 ```JAVA
 public class MyCommands implements Commandable {
@@ -23,7 +23,7 @@ public class MyCommands implements Commandable {
 This currently only supports injecting the plugin that was put into the `CommandRegistrar` and the current `MessageSender` at the time of registration.
 
 # Custom ObjectParser
-If the default supported data types are not enough to support the needs of the plugin, a custom `ObjectParser` can be made. Registering new `ObjectParser`s must be done in the `onLoad` method of the plugin. To create one you have to pass a `Class<?>` and the `ObjectParser` to `ObjectParsers.registerParser`. The object parser method takes an ArgumentStream, which has already been checked whether there is one next argument. In this example, an `ObjectParser` is made for getting a `World` object by name.
+If the default supported data types are not enough to support the needs of the plugin, a custom `ObjectParser` can be made. Registering new `ObjectParser`s must be done in the `onLoad` method of the plugin. To create one you have to pass a `Class<?>` and the `ObjectParser` to `ObjectParsers.registerParser`. The object parser method takes an [ArgumentStream](https://github.com/xChris6041x/Devin/wiki/Commands-101#argumentstream), which has already been checked whether there is one next argument. In this example, an `ObjectParser` is made for getting a `World` object by name.
 
 ```JAVA
 public class MyPlugin extends JavaPlugin {
