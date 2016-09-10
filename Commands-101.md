@@ -39,7 +39,14 @@ CommandResult.usage("Sorry, that was wrong.", false)
 ```
 
 ## ArgumentStream
+The `ArgumentStream` is a class that DEVIN uses to retrieve all the arguments from a command and pass all the arguments to methods that need it. The reason why DEVIN uses the `ArgumentStream` as apposed to a `String[]` is the `ArgumentStream` can hold position data. DEVIN can then parse objects that may require more than one string argument and still know where in the stream it is.
 
+Another reason why it's a good idea to use a `ArgumentStream` is because of it's `implode` method. This method takes all the remaining arguments after the positing and combines them into one string. This also puts the position at the end of the stream because it read through all the arguments. Imploding the stream is useful when you want the last arguments to be a message of some sort, like the tell command. Here is the implode method in action:
+
+```JAVA
+ArgumentStream stream = new ArgumentStream(new String[]{ "Hello", "world!", "What's" "up?" });
+stream.implode(); // This results in "Hello world! What's up?"
+```
 
 # Creating a Command
 First step to making a command is builing a class to hold all the mthods. To keep things structured this class must implement `Commandable`.
