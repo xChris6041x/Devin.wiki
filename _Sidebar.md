@@ -7,11 +7,6 @@
 ### Commands 101
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
 - [Creating a Command](https://github.com/xChris6041x/Devin/wiki/Commands-101#creating-a-command)
-- _Aliases_
-- _Parameter Names_
-- _Permissions_
-- _Optional Arguments_
-- _Registering Commands_
 
 ### Commands 102
 - _Dependency Injection_
