@@ -212,13 +212,16 @@ public class MyCommands implements Commandable {
 ```
 
 # Registering Commands
+Registering a commands in a `Commandable` class only takes a few lines of code. First of all, commands can only be registered in the `onEnable` method of a plugin. Then a `CommandRegistrar` class must be created, taking the plugin and the [MessageSender]() as arguments. After call the `CommandRegistrar.registerCommands(Commandable)` method with the class that has all the commands then all commands are registered with the server. 
+
 ```JAVA
 public class MyPlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        CommandRegistrar cr = new CommandRegistrar(new MessageSender("[INFO]", "[ERROR]"), this);
+        CommandRegistrar cr = new CommandRegistrar(this, new MessageSender("[I]", "[ERR]"));
         cr.registerCommands(new MyCommands());
     }
+
 }
 ```
