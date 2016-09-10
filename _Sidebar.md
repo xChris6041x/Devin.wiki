@@ -10,6 +10,9 @@
 
 ### Commands 101
 - [Getting Started](https://github.com/xChris6041x/Devin/wiki/Commands-101)
+  - [Features](https://github.com/xChris6041x/Devin/wiki/Commands-101#features)
+  - [CommandResult](https://github.com/xChris6041x/Devin/wiki/Commands-101#commandresult)
+  - [ArgumentStream](https://github.com/xChris6041x/Devin/wiki/Commands-101#argumentstream)
 - [Creating a Command](https://github.com/xChris6041x/Devin/wiki/Commands-101#creating-a-command)
   - [Command Methods](https://github.com/xChris6041x/Devin/wiki/Commands-101#command-methods)
   - [Command Arguments](https://github.com/xChris6041x/Devin/wiki/Commands-101#command-arguments)
