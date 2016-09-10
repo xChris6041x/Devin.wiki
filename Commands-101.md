@@ -181,7 +181,7 @@ public class MyCommands implements Commandable {
 By making the first parameter a `Player` guarantees that a player can only use this command. DEVIN does this by only calling the command if the `CommandSender` executing the command is the same class as the parameter or a subclass. You can apply the same concept of a player only command to a console only command by making the first parameter a `ConsoleCommandSender`.
 
 ## Permissions
-Commands can have multiple permission which are required for a command sender to use the command. This is done simply by using the permissions in the `perms` value on the command annotation.
+Commands can have multiple permission which are required for a command sender to use the command. This is done simply by using the permissions in the `perms` value on the command annotation. When the command is registered, it also registers all permissions in the `perms` value.
 
 ```JAVA
 /*
@@ -196,8 +196,6 @@ public class MyCommands implements Commandable {
 
 }
 ```
-
-When the command is registered, it also registers all permissions in the `perms` value.
 
 ## Aliases
 Aliases are other ways the command or sub-command can be named. The name of a command is the last part of the structure, the rest of the structure remains the same. To add aliases to a command you write them in the `aliases` value.
