@@ -23,7 +23,7 @@
 - [Registering Commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#registering-commands)
 
 ### Commands 102
-- _Dependency Injection_
+- [Dependency Injection](https://github.com/xChris6041x/Devin/wiki/Commands-102)
 - _Custom ObjectParsers_
 
 ### Player Data
