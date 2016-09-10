@@ -15,7 +15,7 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Supports aliases on commands and sub-commands.
 
 ## CommandResult
-`CommandResult` is what all commands need to return. This gives developers more flexibility about how errors and successes are handled. The `CommandResult` has three different types it can return: success, failed, and usage. Success just ends quietly and DEVIN doesn't have to do anything, errors must display an error message, and usage displays the command's usage. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
+`CommandResult` is what all commands need to return. This gives developers more flexibility about how errors and successes are handled. The `CommandResult` has three different types it can return: success, failed, and usage. Success just ends quietly and DEVIN doesn't have to do anything, errors must display an error message, and usage displays the command's usage. When the message is shown to the user, it shows it using the headers from the [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender).
 
 ```JAVA
 CommandResult.success(); // Successful execution.
@@ -113,7 +113,7 @@ public class MyCommands implements Commandable {
 ```
 This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here]().
 
-If you need access to the arguments array directly, you can use the [ArgumentStream](). This class must be the last parameter in your method.
+If you need access to the arguments array directly, you can use the [ArgumentStream](https://github.com/xChris6041x/Devin/wiki/Commands-101#argumentstream). This class must be the last parameter in your method.
 
 ### Naming your Arguments
 Right now, the previous commands have usage strings like `/demo <arg0>` and `/add <arg0> <arg1>`. This is not very useful for players using the command. You can name your arguments using the `param` field in the `@Command` annotation. Example:
@@ -221,7 +221,7 @@ public class MyCommands implements Commandable {
 ```
 
 # Registering Commands
-Registering a commands in a `Commandable` class only takes a few lines of code. First of all, commands can only be registered in the `onEnable` method of a plugin. Then a `CommandRegistrar` class must be created, taking the plugin and the [MessageSender]() as arguments. After call the `CommandRegistrar.registerCommands(Commandable)` method with the class that has all the commands then all commands are registered with the server. 
+Registering a commands in a `Commandable` class only takes a few lines of code. First of all, commands can only be registered in the `onEnable` method of a plugin. Then a `CommandRegistrar` class must be created, taking the plugin and the [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender) as arguments. After call the `CommandRegistrar.registerCommands(Commandable)` method with the class that has all the commands then all commands are registered with the server. 
 
 ```JAVA
 public class MyPlugin extends JavaPlugin {
