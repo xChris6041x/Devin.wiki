@@ -15,7 +15,7 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Supports aliases on commands and sub-commands.
 
 ## CommandResult
-`CommandResult` is what all commands that are made with DEVIN's command framework need to return. This gives developers more flexibility about how they would like errors to be handled and how successes should be handled. The `CommandResult` has three different types is can return: success, failed, and usage. Success just ends quietly, errors must display an error message, and usage displays how the command should be used. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
+`CommandResult` is what all commands need to return. This gives developers more flexibility about how errors and successes are handled. The `CommandResult` has three different types it can return: success, failed, and usage. Success just ends quietly and DEVIN doesn't have to do anything, errors must display an error message, and usage displays the command's usage. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
 
 ```JAVA
 CommandResult.success(); // Successful execution.
@@ -23,7 +23,7 @@ CommandResult.failed("Oh no! An error!") // Failed to execute.
 CommandResult.usage(); // Failed to execute and show usage.
 ```  
 
-You can also use success and usage to send messages. Success uses the info header, and usage uses the error header.
+Success and usage can also send messages. Success uses the info header, and usage uses the error header.
 
 ```JAVA
 CommandResult.success("You did it!")
@@ -39,9 +39,8 @@ CommandResult.usage("Sorry, that was wrong.", false)
 ```
 
 
-
 # Creating a Command
-The first thing you need to do to create a command is build a class that will hold all the command methods. To keep things structured this class must implement `Commandable`.
+First step to making a command is builing a class to hold all the mthods. To keep things structured this class must implement `Commandable`.
 
 ```JAVA
 public class MyCommands implements Commandable {
@@ -49,17 +48,16 @@ public class MyCommands implements Commandable {
 ```
 
 ## Command Methods
+Each method in DEVIN which is going to be a command must be annotated with `@Command`. The only required field in the annotation is `struct` (short for structure). This field represents how the command will be structured, with the root command as the first string and then all sub commands separated by spaces. The structure will resemble what you would type the command without the forward slash. The command that is being executed is the last command or sub-command in the structure.
 
-Each method in DEVIN which is going to be a command must be annotated with `@Command`. The only required field in the annotation is `struct` (short for structure). This field represents how the command will be structured, with the root command as the first string and all the sub commands after separated by spaces. The structure will resemble what you would type the command without the forward slash. The command that is being executed is the last command or sub-command in the structure.
-
-The methods must also follow a set of rules for the command to function:
+Methods must also follow a set of rules for the command to function:
 
 - Must be `public`
 - Must return `CommandResult`
 - Must have a minimum of one parameter
 - First parameter must be a `CommandSender` or any subclass of it
 
-Here is how to build a simple **Hello World** command.
+Here is how to build a simple _Hello World_ command.
 
 ```JAVA
 public class MyCommands implements Commandable {
@@ -73,8 +71,7 @@ public class MyCommands implements Commandable {
 ```
 
 ## Command Arguments
-
-Getting information from the command is very important, and DEVIN takes obtaining information from the sender to the next level with automatically parsing (with validation), casting, and placing the argument where it needs to go in your argument. It does this by looking at the commands method signature to figure out the data-type, then DEVIN puts the arguments in the same order they came in, as long as they pass validation. To make it a bit easier to understand here are a few examples.
+Getting information from the command is very important, and DEVIN takes obtaining information from the sender to the next level with automatically parsing (with validation), casting, and placing the argument where it needs to go in your method. It does this by looking at the commands method signature to figure out the data-type, then DEVIN puts the arguments in the same order they came in, as long as they pass validation. To make it a bit easier to understand here are a few examples:
 
 
 ```JAVA
@@ -90,7 +87,7 @@ public class MyCommands implements Commandable {
 
 }
 ```
-If a player would type the command `/demo hello`, it would return `hello` back to him. Here is a more complex example.
+If a player would type the command `/demo hello`, it would return `hello` back to him. Here is a more complex example:
 
 ```JAVA
 /*
@@ -107,10 +104,10 @@ public class MyCommands implements Commandable {
 ```
 This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here]().
 
-If you need access to the arguments array directly. You can use the [ArgumentStream]() as a data type. This data type is only allowed to be the last parameter in your method.
+If you need access to the arguments array directly, you can use the [ArgumentStream](). This class must be the last parameter in your method.
 
 ### Naming your Arguments
-Right now, the previous commands have usages like `/demo <arg0>` and `/add <arg0> <arg1>`. This is not very useful for players using the command. You can name your arguments using the `param` field in the `@Command` annotation. Example:
+Right now, the previous commands have usage strings like `/demo <arg0>` and `/add <arg0> <arg1>`. This is not very useful for players using the command. You can name your arguments using the `param` field in the `@Command` annotation. Example:
 
 ```JAVA
 /*
@@ -118,7 +115,7 @@ Right now, the previous commands have usages like `/demo <arg0>` and `/add <arg0
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add", params = { "num1", "num2" })
+    @Command(struct = "add", params = { "x", "y" })
     public CommandResult add(CommandSender sender, int num1, int num2) {
         CommandResult.success(num1 + num2 + "");
     }
@@ -126,12 +123,12 @@ public class MyCommands implements Commandable {
 }
 ```
 
-This will now have a usage like `/add <num1> <num2>` which describes how the command should be used more clearly.
+This will now have a usage like `/add <x> <y>` which describes how the command should be used more clearly.
 
 ## Optional Arguments
-DEVIN allows for commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. There also cannot be required parameters after and optional parameter has been marked optional.
+DEVIN allows commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. Required parameters cannot go after an optional parameter has been marked optional.
 
-To make a argument optional, annotate the parameter with `@OptionalArg`. This annotation can can take one value, it's default, or it can take none implying `null`. When you add a default value to a parameter it is the string (or string array) form of that value and is parsed after it is registered. Example:
+To make a argument optional, annotate the parameter with `@OptionalArg`. This annotation can can take one value, it's default, or it can take none implying `null`. When you add a default value to a parameter it is the string (or string array) form of that value and is parsed during registration. Example:
 
 ```JAVA
 /*
@@ -178,10 +175,10 @@ public class MyCommands implements Commandable {
 }
 ```
 
-By making the first parameter a `Player` guarantees that a player can only use this command. DEVIN does this by only calling the command if the `CommandSender` executing the command is the same class as the parameter or a subclass. You can apply the same concept of a player only command to a console only command by making the first parameter a `ConsoleCommandSender`.
+By making the first parameter a `Player` it guarantees that a player can only use this command. DEVIN does this by only calling the command if the `CommandSender` executing the command is the same class or subclass of the parameter. You can apply the same concept of a player only command to a console only command by making the first parameter a `ConsoleCommandSender`.
 
 ## Permissions
-Commands can have multiple permission which are required for a command sender to use the command. This is done simply by using the permissions in the `perms` value on the command annotation. When the command is registered, it also registers all permissions in the `perms` value.
+Commands can have multiple permissions which makes it a requirement for the command sender to have those permissions. This is done by using the permissions in the `perms` value on the command annotation. When the command is registered, it also registers all permissions in the `perms` value.
 
 ```JAVA
 /*
@@ -213,3 +210,5 @@ public class MyCommands implements Commandable {
 
 }
 ```
+
+# Registering Commands
