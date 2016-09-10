@@ -38,6 +38,8 @@ CommandResult.error("Oh no! An error!", false)
 CommandResult.usage("Sorry, that was wrong.", false)
 ```
 
+## ArgumentStream
+
 
 # Creating a Command
 First step to making a command is builing a class to hold all the mthods. To keep things structured this class must implement `Commandable`.
