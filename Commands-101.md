@@ -11,8 +11,8 @@ The most powerful aspect of DEVIN is its unique command framework. Since there i
 - Generates a usage string based on the metadata and method signature.
 - Parses string to objects automatically with validation.
 - Intuitively limits which `CommandSender`s can use commands.
-- Supports aliases on commands and sub-commands.
 - Limit who can use commands with permissions.
+- Supports aliases on commands and sub-commands.
 
 ## CommandResult
 `CommandResult` is what all commands that are made with DEVIN's command framework need to return. This gives developers more flexibility about how they would like errors to be handled and how successes should be handled. The `CommandResult` has three different types is can return: success, failed, and usage. Success just ends quietly, errors must display an error message, and usage displays how the command should be used. When the message is shown to the user, it shows it using the headers from the [MessageSender]().
@@ -200,3 +200,18 @@ public class MyCommands implements Commandable {
 When the command is registered, it also registers all permissions in the `perms` value.
 
 ## Aliases
+Aliases are other ways the command or sub-command can be named. The name of a command is the last part of the structure, the rest of the structure remains the same. To add aliases to a command you write them in the `aliases` value.
+
+```JAVA
+/*
+ * This command takes in two numbers and tells the sender the sum of them.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "add", params = { "num1", "num2" }, aliases = { "a", "+" })
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
