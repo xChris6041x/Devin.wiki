@@ -212,3 +212,13 @@ public class MyCommands implements Commandable {
 ```
 
 # Registering Commands
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        CommandRegistrar cr = new CommandRegistrar(new MessageSender("[INFO]", "[ERROR]"), this);
+        cr.registerCommands(new MyCommands());
+    }
+}
+```
