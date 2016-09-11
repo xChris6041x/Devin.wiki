@@ -1,5 +1,4 @@
 - [Home](https://github.com/xChris6041x/Devin/wiki/)
-- _Getting Started_
 
 # Core
 - [Introduction](https://github.com/xChris6041x/Devin/wiki/Core-Introduction)
@@ -25,16 +24,3 @@
 ### Commands 102
 - [Dependency Injection](https://github.com/xChris6041x/Devin/wiki/Commands-102)
 - [Custom ObjectParsers](https://github.com/xChris6041x/Devin/wiki/Commands-102#custom-objectparser)
-
-### Player Data
-- _Adding Player Data_
-- _Receiving Player Data_
-- _Adding Persistent Player Data_
-
-### Serializing
-- _Making an object Serializable_
-- _Registering your Class_
-
-# Mailing
-- _Introduction_
-- _Mail Attachments_
