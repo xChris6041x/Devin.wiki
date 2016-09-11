@@ -4,7 +4,8 @@ DEVIN is a framework for SpigotMC 1.10 that gives developers the tools to build 
 
 # Features
 - MessageSender for simplifying the use of info and error prefixes.
-- A powerful command framework that can automatically register commands and permissions without `plugin.yml`
+- A powerful annotated command framework that can automatically register commands and permissions without `plugin.yml`
 
 # In Development
 - Data API for temporary and persistent data that can have owners such as players and worlds.
+  - Class for serializing and deserializing and object without having to write code.
