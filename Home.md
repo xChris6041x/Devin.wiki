@@ -1,2 +1,2 @@
-![DEVIN](https://s15.postimg.io/h2ytbet3v/DEVIN_alpha.png)
+![DEVIN](https://drive.google.com/file/d/0B5WbuuM1Eym1Qm9CZXZBTktrOWs/view?usp=sharing)
 DEVIN is a framework for SpigotMC 1.10 that gives developers the tools to build better and bigger plugins more efficiently. DEVIN takes care of a lot of the cumbersome code that developers would have to traditionally write so they can spend more time developing a better plugin.
