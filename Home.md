@@ -8,4 +8,5 @@ DEVIN is a framework for SpigotMC 1.10 that gives developers the tools to build 
 
 # In Development
 - Data API for temporary and persistent data that can have owners such as players and worlds.
-  - Class for serializing and deserializing and object without having to write code.
+- Class for serializing and deserializing and object without having to write code.
+- Mailing API (which can be turned off) for sending mail with/without programmable attachments.
