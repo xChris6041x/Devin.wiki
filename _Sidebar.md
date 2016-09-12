@@ -1,4 +1,5 @@
 - [Home](https://github.com/xChris6041x/Devin/wiki/)
+- [Configuration](https://github.com/xChris6041x/Devin/wiki/Configuration)
 
 # Core
 - [Introduction](https://github.com/xChris6041x/Devin/wiki/Core-Introduction)
