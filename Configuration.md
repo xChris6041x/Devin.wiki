@@ -1,3 +1,3 @@
 | Configuration | Description | Values |
 | :-: | :-- | --: |
-| `debug-mode` | Whether DEVIN is in debug mode. If true, it will show all the debug messages | `true`, `false` |
+| `debug-mode` | Whether DEVIN is in debug mode. If true, debug messages will be shown. | `true` or `false` |
