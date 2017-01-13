@@ -4,7 +4,7 @@ DEVIN is a framework for Spigot 1.10+ that gives developers the tools to build b
 
 | Features |
 | --- |
-| `MessageSender` Simplifies sending messages with multi-messages in one line and prefixes. |
+| `MessageSender` Simplifies sending messages with multi-messages and prefixes. |
 | A powerful annotated command framework that can automatically register commands and permissions without `plugin.yml`. |
 | `CommandUtils` is a utility class that has common yet complicated tasks such as pagination |
-| Data API for temporary and persistent data that can have owners such as players and worlds. _This is getting an overhaul from the PlayerData API._ |
+| Linking temporary or persistent data to Players, Worlds, and other objects that use UUID's to identify them._ |
