@@ -1,7 +1,6 @@
 Linking Data in DEVIN is another powerful way to do something big with very little code. You can give players nick names or personal spawns with just a few lines of code.
 
-# Getting Started
-## Features
+# Features
 - Link data to specific Players
 - Link data to specific Worlds
 - Save and Load the data from a YML file.
@@ -40,3 +39,6 @@ Loading the data back into memory has a simalar process as saving it. When you l
 File dataFile = new File(getDataFolder(), "player-data.yml");
 playerData.load(dataFile);
 ```
+
+#Link Data to a World
+This is the same process as with `PlayerData` except you use the `WorldData` class instead and pass a World variable as the object.
