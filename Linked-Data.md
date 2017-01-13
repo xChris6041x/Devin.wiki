@@ -20,9 +20,10 @@ playerData.set(p, "nickname", "GUY");
 ```
 
 ## Getting Data
+Now that we can link data to a player it would make sense that we would want to retrieve it some other time down the road. This examples shows how we can set the display name of the player to what the `nickname` value.
+
 ```JAVA
 p.setDisplayName(playerData.get(p, "nickname"));
-p2.setDisplayName(playerData.get(p2, "nickname"));
 ```
 
 ## Saving Data
