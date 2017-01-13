@@ -41,4 +41,4 @@ playerData.load(dataFile);
 ```
 
 #Linking Data to a World
-This is the same process as with `PlayerData` except you use the `WorldData` class instead and pass a World variable as the object.
+This is the same process as with `PlayerData` except you use the `WorldData` class instead and pass a `World` variable as the object.
