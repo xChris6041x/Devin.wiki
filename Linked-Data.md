@@ -35,6 +35,7 @@ playerData.save(dataFile);
 ```
 
 ## Loading Data
+Loading the data back into memory has a simalar process as saving it. When you load the data back into the `PlayerData` instance, it will clear any previous data that is stored and populate it with the data that is inside the file.
 ```JAVA
 File dataFile = new File(getDataFolder(), "player-data.yml");
 playerData.load(dataFile);
