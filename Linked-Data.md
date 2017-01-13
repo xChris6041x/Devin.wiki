@@ -40,5 +40,5 @@ File dataFile = new File(getDataFolder(), "player-data.yml");
 playerData.load(dataFile);
 ```
 
-#Link Data to a World
+#Linking Data to a World
 This is the same process as with `PlayerData` except you use the `WorldData` class instead and pass a World variable as the object.
