@@ -20,13 +20,15 @@ playerData.set(p, "nickname", "GUY");
 ```
 
 ## Getting Data
-Now that we can link data to a player it would make sense that we would want to retrieve it some other time down the road. This examples shows how we can set the display name of the player to what the `nickname` value.
+Now that we can link data to a player it would make sense we would want to retrieve it some other time down the road. This example shows how we can set the display name of the player to what the `nickname` value.
 
 ```JAVA
 p.setDisplayName(playerData.get(p, "nickname"));
 ```
 
 ## Saving Data
+We have the ability to create values linked to players, and to get those values back and use them. Now we want to make sure that when the server reloads that we can get them back. This is quite simple:
+
 ```JAVA
 File dataFile = new File(getDataFolder(), "player-data.yml");
 playerData.save(dataFile);
