@@ -6,7 +6,7 @@ Linking Data in DEVIN is another powerful way to do something big with very litt
 - Link data to specific Worlds
 - Save and Load the data from a YML file.
 
-# PlayerData
+# Linking Data to a Player
 The `PlayerData` class is the most commonly used class for linking data to a player. Lets see how we do this:
 
 ```JAVA
