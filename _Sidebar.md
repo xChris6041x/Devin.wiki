@@ -25,3 +25,6 @@
 ### Commands 102
 - [Dependency Injection](https://github.com/xChris6041x/Devin/wiki/Commands-102)
 - [Custom ObjectParsers](https://github.com/xChris6041x/Devin/wiki/Commands-102#custom-objectparser)
+
+### Linked Data
+- [Getting Started]()
