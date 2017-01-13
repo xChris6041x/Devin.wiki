@@ -7,9 +7,11 @@ Linking Data in DEVIN is another powerful way to do something big with very litt
 - Save and Load the data from a YML file.
 
 # Linking Data to a Player
-The `PlayerData` class is the most commonly used class for linking data to a player. The data that is linked to the player is a series of key and value pairs. You can have multiple players with the same key, but each key that player is linked to must be unique.
+The `PlayerData` class is the most commonly used class for linking data to a player.
 
 ## Setting Data
+The data that is linked to the player is a series of key and value pairs. You can have multiple players with the same key, but each key that player is linked to must be unique. So to set the data you need the player, a key that is what your value represents and the value itself. The value does not have to be a String, it can be any object.
+
 ```JAVA
 Player p = Bukkit.getPlayers()[0]; // This is a random player we want to link data to.
 
