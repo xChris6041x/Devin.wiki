@@ -5,5 +5,12 @@ Everything that goes into commands, events, and other objects comes from the inj
 
 ```JAVA
 public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        Injector injector = Devin.getInjector(this);
+    }
+
+}
 ```
 
