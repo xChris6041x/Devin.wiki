@@ -3,6 +3,18 @@ This wiki is for the people who want to go even more in depth into the DEVIN com
 # Local MessageSenders
 When registering commands, the `Commandable` can have it's own local [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). This MessageSender is used when sending a message using the `CommandResult` and this MessageSender is the one that is injected (see below). 
 
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
+        cr.registerCommands(new MyCommands(), new MessageSender("local ", "local-error ");
+   }
+
+}
+```
+
 # Dependency Injection
 DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). To inject any of these things create a public field in your class and annotate it with `@DevinInject`. Example:
 
