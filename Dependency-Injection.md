@@ -36,3 +36,20 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
  
+## Injecting Objects
+Lets get to the part where we can finally see some results, injecting our object. To have a field accept our injection, we must annotate it with `@Inject`. The field must match at least one of the injections that we gave it or it will through an error while debugging. This will not break the code, the variable will just be the default. Lets make a simple class that can accept our injections.
+
+```JAVA
+public class MyObject {
+
+    @Inject
+    private SomeManager manager;
+
+    @Inject
+    private ThingManager thingManager;
+
+    public SomeManager getManager() { return manager; }
+    public ThingManager getThingManager() { return thingManager; }
+
+}
+```
