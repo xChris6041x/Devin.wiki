@@ -28,6 +28,11 @@
 
 ### Dependency Injection
 - [Injector](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection)
+  - [Adding Injections](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#adding-injections)
+  - [Injecting Objects](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#injecting-objects)
+  - [Local Injections](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#local-injections)
+- [Injecting Commands](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#injecting-commands)
+- [Injecting Event Listeners](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#injecting-event-listeners)
 
 ### Linked Data
 - [Getting Started]()
