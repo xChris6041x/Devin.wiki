@@ -31,7 +31,7 @@ public class MyPlugin extends JavaPlugin {
 
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
         cr.inject(manager);
-        cr.registerCommands(new MyCommands())
+        cr.registerCommands(new MyCommands());
    }
 
 }
