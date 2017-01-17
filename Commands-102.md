@@ -27,7 +27,7 @@ public class MyPlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        SomeManager manager = new SomeManager(); // This is the object that we will inject.
+        SomeManager manager = new SomeManager(); // The object that will be inject.
 
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
         cr.inject(manager);
