@@ -27,6 +27,7 @@
 - [Custom ObjectParsers](https://github.com/xChris6041x/Devin/wiki/Commands-102#custom-objectparser)
 
 ### Dependency Injection
+- [Injector](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection)
 
 ### Linked Data
 - [Getting Started]()
