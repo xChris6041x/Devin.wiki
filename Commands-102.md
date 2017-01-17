@@ -17,6 +17,7 @@ public class MyPlugin extends JavaPlugin {
 
 # Dependency Injection 
 _THIS IS OUTDATED AND SHOULD NO LONGER BE USED_
+
 DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). To inject any of these things create a public field in your class and annotate it with `@DevinInject`. Example:
 
 ```JAVA
