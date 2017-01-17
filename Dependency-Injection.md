@@ -101,3 +101,6 @@ public class MyPlugin extends JavaPlugin {
 
 }
 ```
+
+# Injecting Commands
+Now we get to the fun stuff, injecting our [Commandables]().
