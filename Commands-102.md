@@ -10,7 +10,7 @@ public class MyPlugin extends JavaPlugin {
     public void onEnable() {
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
         cr.registerCommands(new MyCommands(), new MessageSender("LOCAL", "ERROR");
-   }
+    }
 
 }
 ```
@@ -47,7 +47,7 @@ public class MyPlugin extends JavaPlugin {
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
         cr.inject(manager);
         cr.registerCommands(new MyCommands());
-   }
+    }
 
 }
 
