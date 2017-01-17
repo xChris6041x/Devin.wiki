@@ -9,7 +9,7 @@ public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
-        cr.registerCommands(new MyCommands(), new MessageSender("local ", "local-error ");
+        cr.registerCommands(new MyCommands(), new MessageSender("LOCAL", "ERROR");
    }
 
 }
