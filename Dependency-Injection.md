@@ -103,4 +103,48 @@ public class MyPlugin extends JavaPlugin {
 ```
 
 # Injecting Commands
-Now we get to the fun stuff, injecting our commands. If you haven't read through [Command 101](https://github.com/xChris6041x/Devin/wiki/Commands-101), then I suggest you do so because this will contain information that was gone over on that page.
+Now we get to the fun stuff, injecting our commands. If you haven't read through [Command 101](https://github.com/xChris6041x/Devin/wiki/Commands-101), then I suggest you do so because this will contain information that was gone over on that page. Injecting into commands is very similar to how we injected objects.
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    private SomeManager manager;
+
+    @Override
+    public void onEnable() {
+        manager = new SomeManager();
+        
+        Injector injector = Devin.getInjector(this); // Global Injector
+        injector.add(manager); // Injections without a name
+
+        CommandRegistrar cr = new CommandRegistrar(this, new MessageSender());
+        cr.registerCommands(new MyCommands()); // Registers and injects command.
+    }
+
+}
+```
+
+When injecting into a command, there is no need to call the `inject` method. Just add your injections as you would above and register your command. The one exception is that the `MessageSender` is injected as well without having to add it.
+
+# Injecting Event Listeners
+DEVIN has a short cut way of injecting your event listeners without having to inject the object then register the listener.
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    private SomeManager manager;
+
+    @Override
+    public void onEnable() {
+        manager = new SomeManager();
+        
+        Injector injector = Devin.getInjector(this); // Global Injector
+        injector.add(manager); // Injections without a name
+
+        Devin.registerEvents(new MyListener(), this);
+    }
+
+}
+```
+
+This method will now inject your events and register your event listener at the same time. This also shortens the code a few characters from `Bukkit.getPluginManager().registerEvents`.
