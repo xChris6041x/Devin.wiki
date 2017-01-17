@@ -1,4 +1,4 @@
-DEVIN has it's own flexible dependency injection system for the commands, events and pretty much anything you could possibly need. This was made to save more time and make the code more maintainable by eliminating constructors that would just contain the plugin and a few other things across multiple objects with the same values. Before we get into injecting out managers, plugins, and other stuff into our command classes and events, lets talk about the basics.
+DEVIN has it's own flexible dependency injection system for the commands, events and pretty much anything you could possibly need. This was made to save more time and make the code more maintainable by eliminating constructors that would just contain the plugin and a few other things across multiple objects with the same values. We _could_ make the variables `static`, but if you injected them we could keep everything `private` and out of reach of other plugins. Before we get into injecting out managers, plugins, and other stuff into our command classes and events, lets talk about the basics.
 
 # Injector
 Everything that goes into commands, events, and other objects comes from the injector. Each plugin is assigned it's own global injector which can be obtained like so:
@@ -27,6 +27,7 @@ public class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         manager = new SomeManager();
+        thingManager = new ThingManager();
         
         Injector injector = Devin.getInjector(this); // Global Injector
         injector.add(manager); // Injections without a name
@@ -50,6 +51,29 @@ public class MyObject {
 
     public SomeManager getManager() { return manager; }
     public ThingManager getThingManager() { return thingManager; }
+
+}
+```
+
+Now we have a class that can accept out injections, so lets inject it!
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    private SomeManager manager;
+
+    @Override
+    public void onEnable() {
+        manager = new SomeManager();
+        
+        Injector injector = Devin.getInjector(this); // Global Injector
+        injector.add(manager); // Injections without a name
+
+        MyObject obj = new MyObject();
+        injector.inject(obj);
+
+        System.out.println(obj.getManager());
+    }
 
 }
 ```
