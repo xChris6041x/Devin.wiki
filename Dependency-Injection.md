@@ -55,7 +55,7 @@ public class MyObject {
 }
 ```
 
-Now we have a class that can accept out injections, so lets inject it!
+Now we have a class that can accept our injections, so lets inject it!
 
 ```JAVA
 public class MyPlugin extends JavaPlugin {
