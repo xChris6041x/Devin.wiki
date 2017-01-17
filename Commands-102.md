@@ -15,7 +15,7 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 
-# Dependency Injection
+~~# Dependency Injection
 DEVIN has it's own dependency injection system for the `Commandable` class. This was made to save more time by eliminating constructors that would just contain the plugin and/or [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). To inject any of these things create a public field in your class and annotate it with `@DevinInject`. Example:
 
 ```JAVA
@@ -33,7 +33,8 @@ public class MyCommands implements Commandable {
     }
 
 }
-```
+```~~
+The above is OUTDATED and should not be used.
 
 Every `Commandable` can inject the plugin which registered it and it's `MessageSender`, but you can inject more for easy access to variables. Before you register your commands call the `CommandRegistrar#inject(Object)` method with the object that your want injected.
 
