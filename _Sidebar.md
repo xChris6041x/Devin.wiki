@@ -24,8 +24,9 @@
 
 ### Commands 102
 - [Local MessageSender](https://github.com/xChris6041x/Devin/wiki/Commands-102#local-messagesender)
-- [Dependency Injection](https://github.com/xChris6041x/Devin/wiki/Commands-102)
 - [Custom ObjectParsers](https://github.com/xChris6041x/Devin/wiki/Commands-102#custom-objectparser)
+
+### Dependency Injection
 
 ### Linked Data
 - [Getting Started]()
