@@ -1,6 +1,6 @@
 This wiki is for the people who want to go even more in depth into the DEVIN command framework and get the most out of what it has to offer.
 
-# Local MessageSenders
+# Local MessageSender
 When registering commands, the `Commandable` can have it's own local [MessageSender](https://github.com/xChris6041x/Devin/wiki/Core-Introduction#message-sender). This MessageSender is used when sending a message using the `CommandResult` and this MessageSender is the one that is injected (see below). 
 
 ```JAVA
