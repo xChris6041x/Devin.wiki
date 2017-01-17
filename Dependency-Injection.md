@@ -103,4 +103,4 @@ public class MyPlugin extends JavaPlugin {
 ```
 
 # Injecting Commands
-Now we get to the fun stuff, injecting our commands. If you haven't read through [Command 101](), then I suggest you do so because this will contain information that was gone over on that page.
+Now we get to the fun stuff, injecting our commands. If you haven't read through [Command 101](https://github.com/xChris6041x/Devin/wiki/Commands-101), then I suggest you do so because this will contain information that was gone over on that page.
