@@ -8,9 +8,31 @@ public class MyPlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        Injector injector = Devin.getInjector(this);
+        Injector injector = Devin.getInjector(this); // Global Injector
+        Injector localInjector = new Injector(); // Local Injector.
     }
 
 }
 ```
 
+## Adding Injections
+Injections are the objects that are going to be injected into your objects. You can either add one with a name or without one. If the injection has a name, the name of the field in every object must match that name. This is useful for when you need multiple objects of the same type, since each injection needs a unique name and type pair. If you do not include a name, then the fields can be named whatever you want them to be.
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    private SomeManager manager;
+    private ThingManager thingManager;
+
+    @Override
+    public void onEnable() {
+        manager = new SomeManager();
+        
+        Injector injector = Devin.getInjector(this); // Global Injector
+        injector.add(manager); // Injections without a name
+        injector.add(thingManager, "thingManager"); // Named injection
+    }
+
+}
+```
+ 
