@@ -104,14 +104,14 @@ If a player would type the command `/demo hello`, it would return `hello` back t
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add")
+    @Command(struct = "calc add")
     public CommandResult add(CommandSender sender, int num1, int num2) {
         CommandResult.success(num1 + num2 + "");
     }
 
 }
 ```
-This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/add 1 hello`, it would tell the player that `hello` is not a number and display the usage. Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here](https://github.com/xChris6041x/Devin/wiki/Supported-Data-Types).
+This is where DEVIN makes writing commands significantly easier. All that had to be done to get a number is to tell DEVIN an `int` is needed through the methods signature. Then it automatically parses the strings into ints and calls the method with them. If a player would execute the command `/add 1 2`, it would return `3`. But if the player would execute the command `/calc add 1 hello`, it would tell the player that `hello` is not a number and display the usage. Commands are not limited to using just strings and ints, and the whole list of supported data type (by default) can be found [here](https://github.com/xChris6041x/Devin/wiki/Supported-Data-Types).
 
 If you need access to the arguments array directly, you can use the [ArgumentStream](https://github.com/xChris6041x/Devin/wiki/Commands-101#argumentstream). This class must be the last parameter in your method.
 
@@ -124,7 +124,7 @@ Right now, the previous commands have usage strings like `/demo <arg0>` and `/ad
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add", params = { "x", "y" })
+    @Command(struct = "calc add", params = { "x", "y" })
     public CommandResult add(CommandSender sender, int num1, int num2) {
         CommandResult.success(num1 + num2 + "");
     }
@@ -132,7 +132,7 @@ public class MyCommands implements Commandable {
 }
 ```
 
-This will now have a usage like `/add <x> <y>` which describes how the command should be used more clearly.
+This will now have a usage like `/calc add <x> <y>` which describes how the command should be used more clearly.
 
 ## Optional Arguments
 DEVIN allows commands to have optional arguments, where if the optional argument is not present then the default is put in its place. If there is no default, then `null` is used. This means that if you make a primitive type optional, it _must_ have a default value. Required parameters cannot go after an optional parameter has been marked optional.
@@ -195,7 +195,7 @@ Commands can have multiple permissions which makes it a requirement for the comm
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add", params = { "num1", "num2" }, perms = { "math", "math.add" })
+    @Command(struct = "calc add", params = { "num1", "num2" }, perms = { "math", "math.add" })
     public CommandResult add(CommandSender sender, int num1, int num2) {
         CommandResult.success(num1 + num2 + "");
     }
@@ -212,7 +212,24 @@ Aliases are other ways the command or sub-command can be named. The name of a co
  */
 public class MyCommands implements Commandable {
 
-    @Command(struct = "add", params = { "num1", "num2" }, aliases = { "a", "+" })
+    @Command(struct = "calc add", params = { "num1", "num2" }, aliases = { "a", "+" })
+    public CommandResult add(CommandSender sender, int num1, int num2) {
+        CommandResult.success(num1 + num2 + "");
+    }
+
+}
+```
+
+## Description
+The description (or `desc`) are used to tell the [automatic help commands]() what this command is about, then this is conveyed to the users of your plugin when they use the help command.
+
+```JAVA
+/*
+ * This command takes in two numbers and tells the sender the sum of them.
+ */
+public class MyCommands implements Commandable {
+
+    @Command(struct = "calc add", params = { "num1", "num2" }, aliases = { "a", "+" }, desc = "Add x and y together.")
     public CommandResult add(CommandSender sender, int num1, int num2) {
         CommandResult.success(num1 + num2 + "");
     }
@@ -251,7 +268,7 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 
-The `registerHelpCommands()` method will register a sub command "help" for each command root that is registered at the time. That said, you should register your help commands after all the commands have registered. If "help" for a sub command is not available you can also enter one in yourself.
+The `registerHelpCommands()` method will register a sub command "help" for each command root that is registered at the time. That said, you should register your help commands after all the commands have registered. You can now run the command `/calc help`. This will output the '/calc add <x> <y>If "help" for a sub command is not available you can also enter one in yourself.
 
 ```JAVA
 public class MyPlugin extends JavaPlugin {
