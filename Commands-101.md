@@ -221,7 +221,7 @@ public class MyCommands implements Commandable {
 ```
 
 ## Description
-The description (or `desc`) are used to tell the [automatic help commands]() what this command is about, then this is conveyed to the users of your plugin when they use the help command.
+The description (or `desc`) are used to tell the automatic [help commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#help-commands) what this command is about, then this is conveyed to the users of your plugin when they use the help command.
 
 ```JAVA
 /*
