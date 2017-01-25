@@ -21,6 +21,7 @@
   - [Permissions](https://github.com/xChris6041x/Devin/wiki/Commands-101#permissions)
   - [Aliases](https://github.com/xChris6041x/Devin/wiki/Commands-101#aliases)
 - [Registering Commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#registering-commands)
+  - [Help Commands](https://github.com/xChris6041x/Devin/wiki/Commands-101#help-commands)
 
 ### Commands 102
 - [Local MessageSender](https://github.com/xChris6041x/Devin/wiki/Commands-102#local-messagesender)
