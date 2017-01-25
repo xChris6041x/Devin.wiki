@@ -234,3 +234,23 @@ public class MyPlugin extends JavaPlugin {
 
 }
 ```
+
+## Help Commands
+Once you have your commands register you can add a help command. This will automatically build and paginate your help messages using the metadata from your `@Command` to build the usage. Here is how you do it:
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        CommandRegistrar cr = new CommandRegistrar(this, new MessageSender("[I]", "[ERR]"));
+        cr.registerCommands(new MyCommands());
+
+        cr.registerHelpCommand("add", "help", new MessageSender());
+        cr.registerHelpCommand("main", "help");
+    }
+
+}
+```
+
+If multiple root commands are present, then you have to register a help command for each one. You can add custom local `MessageSender`s to the help command. If you command that you registered help for has sub commands, then all the sub commands will have help messages as well.
