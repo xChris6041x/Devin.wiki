@@ -8,7 +8,7 @@ The `MessageSender` is an object that tells DEVIN about any info headers and err
 MessageSender ms = new MessageSender("[INFO] ", ChatColor.RED + "[ERROR] ");
 ```
 
-Using the message sender from above, it can send messages to `CommandSender`s and broadcast messages.
+Using the message sender from above, it can send messages to `CommandSender`'s, groups of `CommandSender`'s and broadcast messages.
 
 ```JAVA
 ...
@@ -24,6 +24,21 @@ ms.info(sender, "This is important information.", "You get a free diamond!");
 // using a String array.
 String[] errors = new String[]{ "Critical Error!", "Shutting down the server" };
 ms.error(sender, errors);
+```
+
+Below is sending messages to a group.
+
+```JAVA
+...
+
+// Send group a message without headers.
+ms.send({sender0, sender1}, "Hello Everyone!");
+
+// Send group a message with the info headers.
+ms.info({sender0, sender1}, "This is important.");
+
+// Send group a message with the error headers.
+ms.error({sender0, sender1}, "Fatal error has occurred.");
 ```
 
 Below is broadcasting messages.
