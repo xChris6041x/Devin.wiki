@@ -248,12 +248,23 @@ public class MyPlugin extends JavaPlugin {
     public void onEnable() {
         CommandRegistrar cr = new CommandRegistrar(this, new MessageSender("[I]", "[ERR]"));
         cr.registerCommands(new MyCommands());
-
-        cr.registerHelpCommand("add", "help", new MessageSender());
-        cr.registerHelpCommand("main", "help");
+        cr.registerHelpCommands();
     }
 
 }
 ```
 
-If multiple root commands are present, then you have to register a help command for each one. You can add custom local `MessageSender`s to the help command. If you command that you registered help for has sub commands, then all the sub commands will have help messages as well.
+The `registerHelpCommands()` method will register a sub command "help" for each command root that is registered at the time. That said, you should register your help commands after all the commands have registered. If "help" for a sub command is not available you can also enter one in yourself.
+
+```JAVA
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        CommandRegistrar cr = new CommandRegistrar(this, new MessageSender("[I]", "[ERR]"));
+        cr.registerCommands(new MyCommands());
+        cr.registerHelpCommands("helper");
+    }
+
+}
+```
