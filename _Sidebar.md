@@ -36,4 +36,4 @@
 - [Injecting Event Listeners](https://github.com/xChris6041x/Devin/wiki/Dependency-Injection#injecting-event-listeners)
 
 ### Linked Data
-- [Getting Started]()
+- [Getting Started](https://github.com/xChris6041x/Devin/wiki/Linked-Data)
