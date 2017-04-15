@@ -1,0 +1,1 @@
+The Inventory GUI system in DEVIN allows developers to create user interfaces that use clickable dynamic ItemStacks to interact with the server. This gives developers the option to put 10 or 20 related interactions that the player can make in a single interface instead of using 10 to 20 commands.
