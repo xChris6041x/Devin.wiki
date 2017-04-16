@@ -1,8 +1,8 @@
 The Inventory Graphical User Interface (Inventory GUI) is a powerful system that allows developers to create simple user interfaces for their players to interact with instead of having many, many commands. This is just one of the benefits to using the Inventory GUI, and the DEVIN framework takes this idea and makes it come alive with dynamic icons and even a whole dynamic GUI unique to each player.
 
 ## Frame
-The `Frame` is where all the magic happens. It is the object that you as the developer build and deliver to your players. Creating one is very simple:
+In this tutorial, I will describe how this system works by building each topic on top of each other too build a fully functional UI. The `Frame` is where all the magic happens. It is the object that you as the developer build and deliver to your players. Creating one is very simple:
 
-``` JAVA
+```JAVA
 
 ```
