@@ -4,5 +4,22 @@ The Inventory Graphical User Interface (Inventory GUI) is a powerful system that
 In this tutorial, I will describe how this system works by building each topic on top of each other too build a fully functional UI. The `Frame` is where all the magic happens. It is the object that you as the developer build and deliver to your players. Creating one is very simple:
 
 ```JAVA
+public class InventoryGUI implements Commandable {
 
+	private Frame frame;
+
+	public InventoryGUI() {
+		frame = new Frame("First GUI", 6);
+	}
+
+	/*
+	 * This command allows us to open the GUI using /gui.
+	 */
+	@Command(struct = "gui")
+	public CommandResult openGui(Player p) {
+		frame.open(p);
+		return CommandResult.success();
+	}
+
+}
 ```
