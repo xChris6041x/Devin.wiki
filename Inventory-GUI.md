@@ -24,4 +24,4 @@ public class InventoryGUI implements Commandable {
 }
 ```
 
-We create the `Frame` ad an instance variable because we only need to create it once. Even though each player will be using the same frame, they are all unique and will not interfere with one another.
+We create the `Frame` as an instance variable because we only need to create it once. Even though each player will be using the same frame, they are all unique and will not interfere with one another. The `frame.open(p)` opens the GUI for that player.
