@@ -61,4 +61,6 @@ public class InventoryGUI implements Commandable {
 }
 ```
 
-In this example we injected a `MessageSender` so that we can send messages to the player. The `StaticPageContainer` is a simple page that holds predetermined controls. Next we created an _icon_, which is a `ItemStack` that the player can click on. We then give that icon to a `Button` which when clicked will send "Hello World" to the player who clicked it. You can get the current player by using `holder.getPlayer()` or `e.getWhoClicked()`.
+In this example we injected a `MessageSender` so that we can send messages to the player. The `StaticPageContainer` is a simple page that holds predetermined controls. Next we created an _icon_, which is a `ItemStack` that the player can click on. We then give that icon to a `Button` which when clicked will send "Hello World" to the player who clicked it. You can get the current player by using `holder.getPlayer()` or `e.getWhoClicked()`. Lastly we added the button to the page. You can always add more buttons to the page as long as they don't share a position.
+
+## ItemBuilder
