@@ -26,7 +26,7 @@ public class InventoryGUI implements Commandable {
 We create the `Frame` as an instance variable because we only need to create it once. Even though each player will be using the same frame, they are all unique and will not interfere with one another. The `frame.open(p)` opens the GUI for that player.
 
 ## Pages
-It is very easy to add pages to your frame. Just simply create a page and pass in the `Frame` as the parent. In this example we injected a `MessageSender` so that we can send messages to the player.
+It is very easy to add pages to your frame. Just simply create a page and pass in the `Frame` as the parent.
 
 ```JAVA
 public class InventoryGUI implements Commandable {
@@ -60,3 +60,5 @@ public class InventoryGUI implements Commandable {
 
 }
 ```
+
+In this example we injected a `MessageSender` so that we can send messages to the player. The `StaticPageContainer` is a simple page that holds predetermined controls. Next we created an _icon_, which is a `ItemStack` that the player can click on. We then give that icon to a `Button` which when clicked will send "Hello World" to the player who clicked it. You can get the current player by using `holder.getPlayer()` or `e.getWhoClicked()`.
