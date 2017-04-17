@@ -6,20 +6,20 @@ In this tutorial, I will describe how this system works by building each topic o
 ```JAVA
 public class InventoryGUI implements Commandable {
 
-	private Frame frame;
+    private Frame frame;
 
-	public InventoryGUI() {
-		frame = new Frame("First GUI", 6);
-	}
+    public InventoryGUI() {
+        frame = new Frame("First GUI", 6);
+    }
 
-	/*
-	 * This command allows us to open the GUI using /gui.
-	 */
-	@Command(struct = "gui")
-	public CommandResult openGui(Player p) {
-		frame.open(p);
-		return CommandResult.success();
-	}
+    /*
+     * This command allows us to open the GUI using /gui.
+     */
+    @Command(struct = "gui")
+    public CommandResult openGui(Player p) {
+        frame.open(p);
+        return CommandResult.success();
+    }
 
 }
 ```
@@ -33,28 +33,30 @@ public class InventoryGUI implements Commandable {
 
     @Inject
     private MessageSender msgSender;
-	private Frame frame;
+    private Frame frame;
 
-	public InventoryGUI() {
-		frame = new Frame("First GUI", 6);
+    public InventoryGUI() {
+        frame = new Frame("First GUI", 6);
 
-		PageContainer page1 = new StaticPageContainer(frame);
+        PageContainer page1 = new StaticPageContainer(frame);
 
-		ItemStack btn1Icon = new ItemStack(Material.WOOD);
-		Button btn1 = new Button(btn1Icon, 0, (holder, e) -> {
-                    msgSender.info(holder.getPlayer(), "Hello World!");
-                    return true;
-                });
-	}
+        ItemStack btn1Icon = new ItemStack(Material.WOOD);
+        Button btn1 = new Button(btn1Icon, 0, (holder, e) -> {
+            msgSender.info(holder.getPlayer(), "Hello World!");
+            return true;
+        });
 
-	/*
-	 * This command allows us to open the GUI using /gui.
-	 */
-	@Command(struct = "gui")
-	public CommandResult openGui(Player p) {
-		frame.open(p);
-		return CommandResult.success();
-	}
+        page1.addControl(btn1);
+    }
+
+    /*
+     * This command allows us to open the GUI using /gui.
+     */
+    @Command(struct = "gui")
+    public CommandResult openGui(Player p) {
+        frame.open(p);
+        return CommandResult.success();
+    }
 
 }
 ```
